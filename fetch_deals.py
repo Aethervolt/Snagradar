@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch real store deals + real product images from public RSS feeds (and optional FB Marketplace)."""
+"""Fetch real store deals + real product images and sync them to deals.json + Cloudflare D1."""
 import html
 import json
 import os
@@ -14,6 +14,13 @@ RSS_FEEDS = [
     ("Slickdeals Frontpage", "https://slickdeals.net/newsearch.php?mode=frontpage&searcharea=deals&searchin=first&rss=1"),
     ("Slickdeals Popular", "https://slickdeals.net/newsearch.php?mode=popdeals&searcharea=deals&searchin=first&rss=1"),
     ("Slickdeals Feedburner", "https://feeds.feedburner.com/SlickdealsnetFP"),
+    ("Slickdeals Amazon", "https://slickdeals.net/newsearch.php?q=amazon&searcharea=deals&searchin=first&rss=1"),
+    ("Slickdeals Walmart", "https://slickdeals.net/newsearch.php?q=walmart&searcharea=deals&searchin=first&rss=1"),
+    ("Slickdeals Target", "https://slickdeals.net/newsearch.php?q=target&searcharea=deals&searchin=first&rss=1"),
+    ("Slickdeals Best Buy", "https://slickdeals.net/newsearch.php?q=best+buy&searcharea=deals&searchin=first&rss=1"),
+    ("Slickdeals Tech", "https://slickdeals.net/newsearch.php?q=electronics+monitor+laptop+tv&searcharea=deals&searchin=first&rss=1"),
+    ("Slickdeals Tools", "https://slickdeals.net/newsearch.php?q=dewalt+milwaukee+ryobi+drill&searcharea=deals&searchin=first&rss=1"),
+    ("Slickdeals Gaming", "https://slickdeals.net/newsearch.php?q=nintendo+ps5+xbox+gaming&searcharea=deals&searchin=first&rss=1"),
     ("DealNews Recent", "https://www.dealnews.com/rss/"),
     ("TechBargains", "https://www.techbargains.com/rss.xml"),
 ]
@@ -87,10 +94,7 @@ def extract_code(text):
 def find_img_in_html(raw):
     if not raw:
         return ""
-    for pat in (
-        r'data-src=["\']([^"\']+)["\']',
-        r'<img[^>]+src=["\']([^"\']+)["\']',
-    ):
+    for pat in (r'data-src=["\']([^"\']+)["\']', r'<img[^>]+src=["\']([^"\']+)["\']'):
         for m in re.finditer(pat, raw, re.IGNORECASE):
             u = normalize_url(m.group(1))
             if u and not any(bad in u.lower() for bad in ("pixel", "1x1", "spacer", "avatar", "feedburner")):
@@ -137,7 +141,7 @@ def strip_html(text):
 def fetch_rss_deals():
     deals = []
     seen = set()
-    og_budget = 30  # Keep workflow fast while filling missing real store photos
+    og_budget = 40
 
     for feed_name, url in RSS_FEEDS:
         try:
@@ -151,7 +155,7 @@ def fetch_rss_deals():
             print(f"[warn] Skipping {feed_name}: {exc}")
             continue
 
-        for item in items[:30]:
+        for item in items[:50]:
             title = strip_html(item.findtext("title") or "")
             link = (item.findtext("link") or "").strip()
             raw_desc = item.findtext("description") or ""
@@ -250,6 +254,31 @@ def fetch_marketplace_optional():
     return out
 
 
+def push_to_cloudflare(deals):
+    worker_url = os.environ.get("CF_WORKER_URL", "").strip()
+    sync_key = os.environ.get("CF_SYNC_KEY", "").strip()
+    if not worker_url or not sync_key:
+        print("[info] CF_WORKER_URL or CF_SYNC_KEY not set; skipping D1 sync")
+        return
+    for i in range(0, len(deals), 150):
+        chunk = deals[i:i + 150]
+        body = json.dumps({"deals": chunk}).encode("utf-8")
+        req = urllib.request.Request(
+            worker_url,
+            data=body,
+            method="POST",
+            headers={
+                "Content-Type": "application/json",
+                "Authorization": f"Bearer {sync_key}",
+            },
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=25) as resp:
+                print(f"[ok] Synced {len(chunk)} deals -> {resp.read().decode('utf-8')}")
+        except Exception as exc:
+            print(f"[warn] Cloudflare sync failed: {exc}")
+
+
 def main():
     deals = fetch_marketplace_optional() + fetch_rss_deals()
     output = {
@@ -260,6 +289,7 @@ def main():
     with open("deals.json", "w", encoding="utf-8") as f:
         json.dump(output, f, indent=2, ensure_ascii=False)
     print(f"Wrote {len(deals)} real deals to deals.json")
+    push_to_cloudflare(deals)
 
 
 if __name__ == "__main__":
