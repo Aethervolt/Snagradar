@@ -1,9 +1,57 @@
 {
-  "updatedAt": "2026-12-27T23:07:05.616889+00:00",
-  "count": 274,
+  "updatedAt": "2026-12-27T23:31:06.759643+00:00",
+  "count": 279,
   "deals": [
     {
-      "id": "rss-5927407347",
+      "id": "rss-2565208568",
+      "source": "Other Store",
+      "isMarketplace": false,
+      "category": "Bikes & Outdoor",
+      "title": "As Fairy Women's Wireless Full Coverage Jelly Bras (Various) $10",
+      "description": "The As Fairy wireless bra is $9.99 with promo code *88SNAEUF*. It features a seamless full-coverage design with jelly support, light push-up styling, and underarm smoothing. Designed for everyday...",
+      "price": 10.0,
+      "originalPrice": null,
+      "code": "CODE",
+      "url": "https://slickdeals.net/f/20567142-as-fairy-women-s-seamless-wireless-full-coverage-bra-9-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "image": "https://static.slickdealscdn.com/attachment/1/8/6/3/2/3/2/300x300/23093775.thumb",
+      "publishedAt": "2026-12-27T23:23:58+00:00",
+      "votesWorks": 0,
+      "votesExpired": 0
+    },
+    {
+      "id": "rss-7914767131",
+      "source": "Other Store",
+      "isMarketplace": false,
+      "category": "Bikes & Outdoor",
+      "title": "PUMA Golf Men's Avant Tour Golf Shoes (3 Colors) $50 + Free S&H w/ Prime",
+      "description": "Woot! [woot.com] has *PUMA Golf Men's Avant Tour Golf Shoes* (3 colors) on sale for *$49.99*. Shipping is free w/ Prime (must be signed in) or is otherwise a flat $6 fee per order.",
+      "price": 50.0,
+      "originalPrice": null,
+      "code": "",
+      "url": "https://slickdeals.net/f/20593359-puma-golf-men-s-avant-tour-golf-shoes-3-colors-49-99-free-shipping-w-prime-or-6-fee-per-order?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "image": "https://static.slickdealscdn.com/attachment/1/1/4/9/0/0/1/2/300x300/23086629.thumb",
+      "publishedAt": "2026-12-27T23:14:17+00:00",
+      "votesWorks": 0,
+      "votesExpired": 0
+    },
+    {
+      "id": "rss-1519902997",
+      "source": "Walmart",
+      "isMarketplace": false,
+      "category": "Gaming",
+      "title": "Spongebob Squarepants: Battle for Bikini Bottom Rehydrated (Nintendo Switch) $17.95",
+      "description": "Walmart [walmart.com] has *Spongebob Squarepants: Battle for Bikini Bottom Rehydrated *(Nintendo Switch) for *$17.97*. *Shipping is free* w/ Walmart+ or on orders $35+",
+      "price": 17.95,
+      "originalPrice": null,
+      "code": "",
+      "url": "https://slickdeals.net/f/20578632-spongebob-squarepants-battle-for-bikini-bottom-rehydrated-nintendo-switch-17-97-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "image": "https://static.slickdealscdn.com/attachment/1/4/1/3/2/6/0/300x300/23049492.thumb",
+      "publishedAt": "2026-12-27T23:09:41+00:00",
+      "votesWorks": 0,
+      "votesExpired": 0
+    },
+    {
+      "id": "rss-9467482343",
       "source": "Best Buy",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -19,7 +67,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-3964052431",
+      "id": "rss-5466092656",
       "source": "Walmart",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -35,7 +83,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-9995685456",
+      "id": "rss-1889701920",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -51,13 +99,13 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-3441636206",
+      "id": "rss-4861059161",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
       "title": "Macy's Christmas Ornaments & Decor Clearance Up to 80% Off + Free Pickup",
-      "description": "Up to 80% Off: Macy's Christmas Ornaments & Decor Clearance Some items: *Buy 1, Get 2nd 50% Off* / *$10 Star Money per $50* Shipping is free on orders $39+ for Star Rewards members (free to...",
-      "price": 10.0,
+      "description": "Macy's is offering *Christmas Ornaments & Decor Clearance: Up to 80% Off*. Choose free store pickup where stock permits; otherwise, *shipping is free* on $39+ orders for Star Rewards members (free to...",
+      "price": 39.0,
       "originalPrice": null,
       "code": "",
       "url": "https://slickdeals.net/f/20591688-macy-s-christmas-ornaments-decor-clearance-up-to-80-off-free-pickup?utm_source=rss&utm_content=fp&utm_medium=RSS2",
@@ -67,7 +115,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-6573713284",
+      "id": "rss-8300016212",
       "source": "Best Buy",
       "isMarketplace": false,
       "category": "Electronics",
@@ -83,12 +131,12 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-4348281301",
-      "source": "Amazon",
+      "id": "rss-1008987988",
+      "source": "Other Store",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
       "title": "Carhartt Men's Paxton Logo Graphic Hooded Sweatshirt (Various) from $40 + Free S&H",
-      "description": "Amazon has *Carhartt Men's Paxton Logo Graphic Hooded Sweatshirt* (various) on sale at prices *from $39.99* as listed below. *Shipping is free*. * *Note*: Pricing and availability may vary by size....",
+      "description": "Dusty Olive colorway is on sale in all sizes from small to 4XL. lowest price ever. $40.19 Other colors on sale as well for slightly more. *-*Limited Edition Logo, Durable Water Repellent, 10.5 Oz....",
       "price": 40.0,
       "originalPrice": null,
       "code": "",
@@ -99,12 +147,12 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-9196386870",
+      "id": "rss-9127028352",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Tools",
       "title": "2-Pc Klein Tools 4-1/2\" Trim & 7\" Rafter Square Kit (Orange) $17 + Free S&H",
-      "description": "Lowe's has *2-Piece Klein Tools 4-1/2\" Trim & 7\" Rafter Square Kit* (Orange, 93547SQVP) on sale for *$16.98*. *Shipping is free* for MyLowe's Rewards Members (free to join). Otherwise, shipping...",
+      "description": "Lowe's has Klein Tools Trim and Rafter Square Kit, 2-Piece for $16.98. Store pickup is free or shipping is free for MyLowe's Rewards members.[LIST][*]Trim and Rafter Square Kit includes 4-1/2-Inch...",
       "price": 17.0,
       "originalPrice": null,
       "code": "",
@@ -115,7 +163,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-3782238171",
+      "id": "rss-404647274",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -131,12 +179,12 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-6810728225",
+      "id": "rss-1320535380",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
       "title": "Nike Women's Air Max 95 Big Bubble Shoes (2 Colors) $77.95 + Free S&H",
-      "description": "Nike has *Nike Women's Air Max 95 Big Bubble Shoes* (various) on sale for *$77.97*. *Shipping is free* for Nike Members (free to join).[LIST][*]*Note*: Sizing and availability may vary.",
+      "description": "Nike Women's Air Max 95 Big Bubble Shoes (2 Colors) *$77.97* Shipping is free on orders $50+ for Nike members (free to join). _Available_ * White / Pink Rise / Wolf Grey / Light Crimson...",
       "price": 77.95,
       "originalPrice": null,
       "code": "",
@@ -147,7 +195,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-7897376949",
+      "id": "rss-1483176737",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -163,12 +211,12 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-3336180943",
+      "id": "rss-5501464679",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
       "title": "Nike Men's Air Max Alpha Trainer 6 Workout Shoes (3 Colors) $45.95 + Free S&H on $50+",
-      "description": "Nike has *Nike Men's Air Max Alpha Trainer 6 Premium Workout Shoes* (various) on sale for *$45.97*. *Shipping is free* on $50+ orders for Nike Members (free to join).",
+      "description": "Nike Men's Air Max Alpha Trainer 6 Premium Workout Shoes (Black / Pencil Point / Anthracite / Bright Crimson) *$45.97* Shipping is free on orders $50+ for Nike members (free to join). ...",
       "price": 45.95,
       "originalPrice": null,
       "code": "",
@@ -179,15 +227,15 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-1731472580",
-      "source": "Best Buy",
+      "id": "rss-221110045",
+      "source": "Other Store",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
       "title": "250W 6-Port Anker Prime GaN Charging Station w/ Smart Display $100 + Free S&H",
-      "description": "Grab the Anker Prime 250W 6-Port GaN Charging Station with Smart Display in Silver at Best Buy for $99.99, down from $169.99 (no promo code needed). It delivers up to 250W of total output across four...",
+      "description": "Various Retailers have *250W 6-Port Anker Prime GaN Charging Station w/ Smart Display* (Silver, A2345141) on sale for *$99.99*. *Shipping is free*. Thanks to Community Members *chrislnurse* and...",
       "price": 100.0,
       "originalPrice": null,
-      "code": "CODE",
+      "code": "",
       "url": "https://slickdeals.net/f/20595414-anker-prime-250w-gan-charging-station-6-port-with-smart-display-silver-99-99-41-off?utm_source=rss&utm_content=fp&utm_medium=RSS2",
       "image": "https://static.slickdealscdn.com/attachment/5/1/9/1/1/6/9/300x300/23091162.thumb",
       "publishedAt": "2026-12-27T22:24:24+00:00",
@@ -195,12 +243,12 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-5461312278",
+      "id": "rss-7364574000",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Electronics",
       "title": "DeWALT 20V Max XR Brushless Jigsaw Starter Kit w/ 6.0 + 4.0 Ah Batteries/Charger $199 + Free S&H",
-      "description": "Home Depot has *DeWALT 20V Max XR Brushless Jigsaw Starter Kit w/ 6.0 + 4.0 Ah Batteries/Charger* (DCS334BDCB2460C, DCS334BDCB246C) on sale for *$199*. *Shipping is free* or choose curbside pickup...",
+      "description": "Home Depot [homedepot.com] has *DEWALT 20V MAX XR Brushless Cordless Jigsaw w/ 6.0Ah & 4.0Ah Batteries* on sale for *$199*. Select *free store pickup* where available.",
       "price": 199.0,
       "originalPrice": null,
       "code": "",
@@ -211,7 +259,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-4023581700",
+      "id": "rss-6975508438",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -227,12 +275,12 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-9040735727",
+      "id": "rss-9992080354",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
       "title": "Nike Men's LeBron TR 1 Workout Shoes $55.95 + Free S&H",
-      "description": "Nike has *Nike Men's LeBron TR 1 Workout Shoes* (Phantom/Light Orewood Brown/Metallic Gold/Camo Green, FJ6151-009) on sale for *$55.97*. *Shipping is free* for Nike Members (free to join).",
+      "description": "Nike Men's LeBron TR 1 Workout Shoes (Phantom / Light Orewood Brown / Metallic Gold / Camo Green) *$55.97* Shipping is free on orders $50+ for Nike members (free to join). ...",
       "price": 55.95,
       "originalPrice": null,
       "code": "",
@@ -243,7 +291,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-7519006608",
+      "id": "rss-5739359633",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -259,12 +307,12 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-2175035708",
+      "id": "rss-600379977",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Electronics",
       "title": "48-Ct Gihen Washing Machine Cleaner Tablets w/ Descaler & Odor Remover $9 + Free S&H",
-      "description": "LovYu via Amazon has *48-Count Gihen Washing Machine Cleaner Tablets w/ Descaler & Odor Remover* on sale for $34.99 - $26 off when you apply promo code 7B590U5J on the checkout page = *$8.99*....",
+      "description": "LovYu via Amazon [amazon.com] has *48-Count Gihen Washing Machine Cleaner Tablets w/ Descaler & Odor Remover* on sale for $34.99 - *$26 off *when you apply promo code 7B590U5J or F6MDIHT0 at...",
       "price": 9.0,
       "originalPrice": null,
       "code": "CODE",
@@ -275,12 +323,12 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-166726987",
+      "id": "rss-8200904497",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Electronics",
       "title": "2-Pk SWZA USB-C Rechargeable Zoomable LED Headlamps w/ Motion Sensor & Rear Light $25.90 + Free S&H",
-      "description": "Suitfeel Office via Amazon has *2-Pk SWZA USB-C Rechargeable Zoomable LED Headlamps w/ Motion Sensor & Red Rear Light* on sale for $36.99 - $11.10 (30%) off when you apply promo code W02N98UH on the...",
+      "description": "Suitfeel Office via Amazon [amazon.com] has *2-Pack SWZA Rechargeable Adjustable LED Headlamps w/ Motion Sensor* *& 3 Modes* on sale for $36.99 - *30% off* when you apply promo code W02N98UH at...",
       "price": 25.9,
       "originalPrice": null,
       "code": "CODE",
@@ -291,12 +339,12 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-5743455754",
+      "id": "rss-1009393945",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
       "title": "50' eufy E22 Permanent Outdoor String Lights w/ 30 Triple-LED RGB+WW Nodes $76 + Free S&H",
-      "description": "Anker EufyHome via Amazon has *eufy E22 50' Permanent Outdoor String Lights w/ 30 Triple-LED RGB+WW Nodes* (White or Black) on sale for *$75.99*. *Shipping is free*. * Note: Available for a limited...",
+      "description": "Anker EufyHome via Amazon [amazon.com] has *50-Ft eufy Permanent Outdoor Lights E22 (White)* for *$75.99*. *Shipping is free* w/ Prime or on $35+ orders. That's a better price than the recent...",
       "price": 76.0,
       "originalPrice": null,
       "code": "",
@@ -307,12 +355,12 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-3611068955",
+      "id": "rss-7955734190",
       "source": "Best Buy",
       "isMarketplace": false,
       "category": "Electronics",
       "title": "75\" Samsung U7900 Series UHD 4K Smart Tizen TV (2026) $400 + Free S&H",
-      "description": "Best Buy has *75\" Samsung U7900 Series UHD 4K Smart Tizen TV* (2026 Model, UN75U7900HFXZA) on sale for *$399.99*. *Shipping is free* or select free store pickup where stock permits. * *Note*:...",
+      "description": "Best Buy has Samsung - 75\" Class U7900 Series UHD 4K Smart Tizen TV for $399.99. Shipping is free. about_:[LIST][*]Screen Size: 75\"[*]Resolution: 4K UHD (3840 × 2160)[*]Display Type: LED[*]HDR:...",
       "price": 400.0,
       "originalPrice": null,
       "code": "",
@@ -323,12 +371,12 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-672299882",
+      "id": "rss-1222982741",
       "source": "Best Buy",
       "isMarketplace": false,
       "category": "Electronics",
       "title": "HP OmniBook X Flip Laptop: Ryzen AI 7 445, 14\" 1200p OLED 120Hz, 24GB DDR5, 1TB SSD $1100 + Free S&H",
-      "description": "Best Buy has *HP OmniBook X Flip Laptop* (Deep Espresso, D3KT9UA#ABA) on sale for *$1099.99*. *Shipping is free* or select free store pickup where stock permits. * *Note*: Availability for pickup...",
+      "description": "https://www.bestbuy.com/product/h...JJGWKPCC8C",
       "price": 1100.0,
       "originalPrice": null,
       "code": "",
@@ -339,7 +387,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-819543698",
+      "id": "rss-3495721429",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Electronics",
@@ -355,55 +403,71 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-3180442951",
-      "source": "Amazon",
-      "isMarketplace": false,
-      "category": "Bikes & Outdoor",
-      "title": "16-Oz Dawn Platinum Plus Powerwash Dish Spray (Various Scents) $2.70 w/ S&S",
-      "description": "Amazon has *16-Oz Dawn Platinum Plus Powerwash Dish Spray* (Various Scents) listed below on sale for $4.94 - $2 off when you 'clip' the coupon on product page - $0.25 (5%) off when you check out via...",
-      "price": 2.7,
-      "originalPrice": null,
-      "code": "",
-      "url": "https://slickdeals.net/f/20594337-16-fl-oz-dawn-powerwash-dish-spray-various-scents-2-69-w-coupon-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23089050.thumb",
-      "publishedAt": "2026-12-27T21:35:23+00:00",
-      "votesWorks": 0,
-      "votesExpired": 0
-    },
-    {
-      "id": "rss-108646740",
-      "source": "Amazon",
-      "isMarketplace": false,
-      "category": "Gaming",
-      "title": "Yakuza Kiwami 3 & Dark Ties (PS5) $20",
-      "description": "Amazon has *Yakuza Kiwami 3 & Dark Ties* (PlayStation 5) on sale for *$19.99*. *Shipping is free* w/ Prime or on $35+ orders. Thanks to Deal Hunter *BBQchicken* for sharing this deal. *About...",
-      "price": 20.0,
-      "originalPrice": null,
-      "code": "",
-      "url": "https://slickdeals.net/f/20587281-yakuza-kiwami-3-dark-ties-ps5-20-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "image": "https://static.slickdealscdn.com/attachment/1/4/1/3/2/6/0/300x300/23072604.thumb",
-      "publishedAt": "2026-12-27T21:29:41+00:00",
-      "votesWorks": 0,
-      "votesExpired": 0
-    },
-    {
-      "id": "rss-9415980730",
+      "id": "rss-5466769952",
       "source": "Other Store",
       "isMarketplace": false,
-      "category": "Electronics",
-      "title": "DeWALT 20V MAX Brushless Cordless Drill/Driver & Impact Driver Combo Kit $149 + Free S&H",
-      "description": "Lowe's has *DeWALT 20V MAX Brushless Cordless Drill/Driver & Impact Driver Combo Kit* (DCK227D2) on sale for *$149*. *Shipping is free* or choose store pickup where stock permits. * *Note*:...",
-      "price": 149.0,
+      "category": "Bikes & Outdoor",
+      "title": "Anvil 7.5 in. Office Scissors $0.98",
+      "description": "Anvil 7.5 in. Office Scissors $0.98 https://www.homedepot.com/p/Anvil.../341983414",
+      "price": 0.98,
       "originalPrice": null,
       "code": "",
-      "url": "https://slickdeals.net/f/20595864-dewalt-20v-max-brushless-compact-drill-driver-impact-driver-combo-kit-w-2-batteries-charger-bag-149-free-store-pickup-at-lowe-s-or-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "image": "https://static.slickdealscdn.com/attachment/1/3/5/8/6/2/3/300x300/23091831.thumb",
-      "publishedAt": "2026-12-27T21:28:43+00:00",
+      "url": "https://slickdeals.net/f/20596179-anvil-7-5-in-office-scissors-0-98?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "image": "https://static.slickdealscdn.com/attachment/2/9/0/9/7/3/8/5/300x300/23092770.thumb",
+      "publishedAt": "2026-12-27T20:45:56+00:00",
       "votesWorks": 0,
       "votesExpired": 0
     },
     {
-      "id": "rss-4049987073",
+      "id": "rss-1735581051",
+      "source": "Best Buy",
+      "isMarketplace": false,
+      "category": "Bikes & Outdoor",
+      "title": "GOOLOO - GT4000S 4000A Jump Starter, 100W Two-Way Fast Charging, 12V Lithium Booster for All Gas & Up to 10L Diesel Engine $94.99",
+      "description": "https://www.bestbuy.com/product/g...u/12178227",
+      "price": 94.99,
+      "originalPrice": null,
+      "code": "",
+      "url": "https://slickdeals.net/f/20593794-gooloo-gt4000s-4000a-jump-starter-100w-two-way-fast-charging-12v-lithium-booster-for-all-gas-up-to-10l-diesel-engine-94-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "image": "https://static.slickdealscdn.com/attachment/1/8/2/8/3/4/300x300/23087445.thumb",
+      "publishedAt": "2026-12-27T06:02:08+00:00",
+      "votesWorks": 0,
+      "votesExpired": 0
+    },
+    {
+      "id": "rss-9802358341",
+      "source": "Other Store",
+      "isMarketplace": false,
+      "category": "Bikes & Outdoor",
+      "title": "Pit Viper Polarized & Non Polarized Sunglasses from $39 + Free Shipping",
+      "description": "Eyedictive [eyedictive.com] has Pit Viper Polarized & Non Polarized Sunglasses on sale from $39 when you apply coupon code *FR37CCB20* at checkout. *Shipping is free.* *Available*[LIST][*]Pit...",
+      "price": 39.0,
+      "originalPrice": null,
+      "code": "CODE",
+      "url": "https://slickdeals.net/f/20568261-pit-viper-polarized-non-polarized-sunglasses-from-39-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "image": "https://static.slickdealscdn.com/attachment/3/4/2/9/3/0/8/300x300/23022666.thumb",
+      "publishedAt": "2026-12-21T16:25:30+00:00",
+      "votesWorks": 0,
+      "votesExpired": 0
+    },
+    {
+      "id": "rss-8039909801",
+      "source": "Other Store",
+      "isMarketplace": false,
+      "category": "Tools",
+      "title": "FREE gift, Harbor Freight, 12/28 - 31, ITC any purchase, non-ITC $34.99, choice of ammo box, 4 pk ratchet straps, tool bag",
+      "description": "From 12/28 - 12/31, Harbor Freight will offer a FREE gift with any purchase, in store for ITC members, no coupon required. Non-ITC members receive gift with $34.99 purchase and must present...",
+      "price": 34.99,
+      "originalPrice": null,
+      "code": "REQUIRED",
+      "url": "https://slickdeals.net/f/20596527-free-gift-harbor-freight-12-28-31-itc-any-purchase-non-itc-34-99-choice-of-ammo-box-4-pk-ratchet-straps-tool-bag?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "image": "https://static.slickdealscdn.com/attachment/1/3/8/5/0/5/5/300x300/23093517.thumb",
+      "publishedAt": "2026-12-27T22:37:49+00:00",
+      "votesWorks": 0,
+      "votesExpired": 0
+    },
+    {
+      "id": "rss-685545201",
       "source": "Walmart",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -419,7 +483,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-7507030101",
+      "id": "rss-747434358",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -435,7 +499,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-3799453837",
+      "id": "rss-7283173967",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -451,7 +515,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-2727341084",
+      "id": "rss-3960447009",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -467,7 +531,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-4230159161",
+      "id": "rss-6995719717",
       "source": "Walmart",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -483,7 +547,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-5728664952",
+      "id": "rss-1251972854",
       "source": "Walmart",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -499,7 +563,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-8438457668",
+      "id": "rss-5799919820",
       "source": "Walmart",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -515,7 +579,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-9359918007",
+      "id": "rss-8528926047",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -531,7 +595,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-3048200458",
+      "id": "rss-3975957433",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -547,7 +611,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-9437317543",
+      "id": "rss-3254558269",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -563,7 +627,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-2842689184",
+      "id": "rss-6592722358",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Tools",
@@ -579,7 +643,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-8294876149",
+      "id": "rss-1683265035",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -595,7 +659,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-2583257265",
+      "id": "rss-7525203694",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -611,7 +675,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-9408853494",
+      "id": "rss-3185169356",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -627,7 +691,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-6910727155",
+      "id": "rss-8544654790",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Electronics",
@@ -643,7 +707,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-3068235575",
+      "id": "rss-4023714499",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Electronics",
@@ -659,12 +723,12 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-3133506435",
+      "id": "rss-919145540",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
       "title": "IT: Welcome to Derry - The Complete 1st Season (Blu-ray) $14.72 + Free S/H @ eBay",
-      "description": "VIP Outlet via eBay * IT: Welcome to Derry - The Complete First Season [ebay.com] (3-Disc Blu-ray Set) * *$14.72* + free shipping w/ code VIPDEC2026SAVE8 Click here [ebay.com] to read buyer...",
+      "description": "VIP Outlet via eBay * IT: Welcome to Derry - The Complete First Season [ebay.com] (Blu-ray) * *$14.72* w/ code VIPDEC2026SAVE8 You may click here [ebay.com] to see all buyer feedback...",
       "price": 14.72,
       "originalPrice": null,
       "code": "VIPDEC2026SAVE8",
@@ -675,7 +739,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-588886157",
+      "id": "rss-6716247262",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -691,7 +755,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-9898925126",
+      "id": "rss-8328454250",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -707,7 +771,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-7602960985",
+      "id": "rss-1412311941",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -723,7 +787,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-4036231221",
+      "id": "rss-3124139930",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -739,71 +803,55 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-2664429889",
+      "id": "rss-8959775475",
+      "source": "Amazon",
+      "isMarketplace": false,
+      "category": "Bikes & Outdoor",
+      "title": "16-Oz Dawn Platinum Plus Powerwash Dish Spray (Various Scents) $2.70 w/ S&S",
+      "description": "Amazon [amazon.com] has *16-Fl Oz Dawn Powerwash Dish Spray (Lemon - Powerwash Spray)* on sale for $4.94 - $2.00 off when you 'clip' the coupon [amazon.com] on the product page - $0.25 (5%) off when...",
+      "price": 2.7,
+      "originalPrice": null,
+      "code": "",
+      "url": "https://slickdeals.net/f/20594337-16-fl-oz-dawn-powerwash-dish-spray-various-scents-2-69-w-coupon-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23089050.thumb",
+      "publishedAt": "2026-12-27T21:35:23+00:00",
+      "votesWorks": 0,
+      "votesExpired": 0
+    },
+    {
+      "id": "rss-6902152482",
+      "source": "Amazon",
+      "isMarketplace": false,
+      "category": "Gaming",
+      "title": "Yakuza Kiwami 3 & Dark Ties (PS5) $20",
+      "description": "Amazon [amazon.com] has *Yakuza Kiwami 3 & Dark Ties* (PS5) for *$19.99*. *Shipping is free* with Prime or on $35+",
+      "price": 20.0,
+      "originalPrice": null,
+      "code": "",
+      "url": "https://slickdeals.net/f/20587281-yakuza-kiwami-3-dark-ties-ps5-20-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "image": "https://static.slickdealscdn.com/attachment/1/4/1/3/2/6/0/300x300/23072604.thumb",
+      "publishedAt": "2026-12-27T21:29:41+00:00",
+      "votesWorks": 0,
+      "votesExpired": 0
+    },
+    {
+      "id": "rss-3437454329",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Electronics",
-      "title": "Anker Prime Charging Station, 250W 6-Port GaN USB-C | 2.26\" LCD Display $100",
-      "description": "Anker Prime Charging Station, 250W 6-Port GaN USB C Charger | 2.26\" LCD Smart Display Control, Compatible with iPhone, Galaxy, MacBook, Dell for Home Office, Gaming Desk Accessories $100 ...",
-      "price": 100.0,
+      "title": "DeWALT 20V MAX Brushless Cordless Drill/Driver & Impact Driver Combo Kit $149 + Free S&H",
+      "description": "Lowe's [lowes.com] has *DEWALT 20V MAX Brushless Compact Drill/Driver & Impact Driver Combo Kit w/ 2 Batteries, Charger & Bag *on sale for *$149*. Select *free store pickup* where available,...",
+      "price": 149.0,
       "originalPrice": null,
       "code": "",
-      "url": "https://slickdeals.net/f/20596065-anker-prime-charging-station-250w-6-port-gan-usb-c-2-26-lcd-display-100?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "image": "https://static.slickdealscdn.com/attachment/2/9/0/9/7/3/8/5/300x300/23092419.thumb",
-      "publishedAt": "2026-12-27T20:20:22+00:00",
+      "url": "https://slickdeals.net/f/20595864-dewalt-20v-max-brushless-compact-drill-driver-impact-driver-combo-kit-w-2-batteries-charger-bag-149-free-store-pickup-at-lowe-s-or-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "image": "https://static.slickdealscdn.com/attachment/1/3/5/8/6/2/3/300x300/23091831.thumb",
+      "publishedAt": "2026-12-27T21:28:43+00:00",
       "votesWorks": 0,
       "votesExpired": 0
     },
     {
-      "id": "rss-6233506451",
-      "source": "Other Store",
-      "isMarketplace": false,
-      "category": "Gaming",
-      "title": "$0.99: Half-Life: Opposing Force @ Steam",
-      "description": "Steam [steampowered.com] has *Half-Life: Opposing Force* on sale for *$0.99*. *Deal Info:* * Current price: *$0.99* * Popularity: *166 current Steam players* * Customer reviews: *Overwhelmingly...",
-      "price": 0.99,
-      "originalPrice": null,
-      "code": "",
-      "url": "https://slickdeals.net/f/20596059-0-99-half-life-opposing-force-steam?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "image": "https://static.slickdealscdn.com/attachment/8/6/7/1/9/300x300/23092413.thumb",
-      "publishedAt": "2026-12-27T20:19:23+00:00",
-      "votesWorks": 0,
-      "votesExpired": 0
-    },
-    {
-      "id": "rss-5451601006",
-      "source": "Other Store",
-      "isMarketplace": false,
-      "category": "Bikes & Outdoor",
-      "title": "Orient Men's Kamasu Mako V 41mm Automatic Watch sapphire crystal Day Date RA-AA0826Y $260",
-      "description": "Orient Men's Sports Kamasu Mako V 41mm Automatic Watch RA-AA0826Y EXTRA20 https://www.overstock.com/Jewelry...earchidx=1 Details ITEM#: 47341790 Orient Men's Sports Kamasu Mako V 41mm...",
-      "price": 260.0,
-      "originalPrice": null,
-      "code": "",
-      "url": "https://slickdeals.net/f/20595984-orient-men-s-kamasu-mako-v-41mm-automatic-watch-sapphire-crystal-day-date-ra-aa0826y-260?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "image": "https://static.slickdealscdn.com/attachment/4/9/2/5/6/2/300x300/23092194.thumb",
-      "publishedAt": "2026-12-27T20:05:07+00:00",
-      "votesWorks": 0,
-      "votesExpired": 0
-    },
-    {
-      "id": "rss-8331187077",
-      "source": "Other Store",
-      "isMarketplace": false,
-      "category": "Bikes & Outdoor",
-      "title": "Orient Men's Sports Mako GMT 42mm Automatic Sapphire Crystal Watch $307",
-      "description": "Orient Men's Sports Mako GMT 42mm Automatic Watch EXTRA20 $7 under Ashford’s already heavily discounted price - automatic movement - sapphire crystal - 200m water resistance ...",
-      "price": 307.0,
-      "originalPrice": null,
-      "code": "",
-      "url": "https://slickdeals.net/f/20595969-orient-men-s-sports-mako-gmt-42mm-automatic-sapphire-crystal-watch-307?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "image": "https://static.slickdealscdn.com/attachment/4/9/2/5/6/2/300x300/23092101.thumb",
-      "publishedAt": "2026-12-27T20:00:00+00:00",
-      "votesWorks": 0,
-      "votesExpired": 0
-    },
-    {
-      "id": "rss-9957935471",
+      "id": "rss-4981586841",
       "source": "Best Buy",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -819,7 +867,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-4330678243",
+      "id": "rss-8880749007",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -835,7 +883,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-9238929827",
+      "id": "rss-7365113017",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -851,7 +899,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-63660256",
+      "id": "rss-1041137892",
       "source": "Best Buy",
       "isMarketplace": false,
       "category": "Electronics",
@@ -867,7 +915,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-6474800058",
+      "id": "rss-4394143822",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Tools",
@@ -883,7 +931,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-2626916455",
+      "id": "rss-3610984510",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -899,7 +947,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-8707129351",
+      "id": "rss-2320396675",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -915,7 +963,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-1080007525",
+      "id": "rss-686154986",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -931,7 +979,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-1884279324",
+      "id": "rss-903639124",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -947,7 +995,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-7367445760",
+      "id": "rss-9259147445",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -963,7 +1011,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-5226936315",
+      "id": "rss-6138339467",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -979,7 +1027,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-6978952291",
+      "id": "rss-265361121",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -995,7 +1043,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-5706061532",
+      "id": "rss-8959937568",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -1011,7 +1059,55 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-7956860202",
+      "id": "rss-1910293664",
+      "source": "Amazon",
+      "isMarketplace": false,
+      "category": "Bikes & Outdoor",
+      "title": "280-Count Centrum Silver Minis Women's 50+ Multivitamin $9.34 w/ S&S + Free Shipping w/ Prime or on $35+",
+      "description": "Amazon [amazon.com] has *280-Count Centrum Silver Minis Women's 50+ Multivitamin* on sale for $16.98 - 40% off when you 'clip' the coupon on product page [amazon.com] - 5% off when you checkout via...",
+      "price": 9.34,
+      "originalPrice": null,
+      "code": "",
+      "url": "https://slickdeals.net/f/20596611-280-count-centrum-silver-minis-women-s-50-multivitamin-9-34-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "image": "https://static.slickdealscdn.com/attachment/3/1/5/9/4/1/5/9/300x300/23093778.thumb",
+      "publishedAt": "2026-12-27T23:29:25+00:00",
+      "votesWorks": 0,
+      "votesExpired": 0
+    },
+    {
+      "id": "rss-3978344621",
+      "source": "Amazon",
+      "isMarketplace": false,
+      "category": "Bikes & Outdoor",
+      "title": "170-Count Centrum Men's MultiGummies Multivitamin (Assorted Fruit) $7.39 w/ S&S + Free Shipping w/ Prime or on $35+",
+      "description": "Amazon [amazon.com] has *170-Count Centrum Men's MultiGummies Multivitamin (Assorted Fruit)* on sale for $11.99 - $4 off when you 'clip' the coupon on product page [amazon.com] - 5% off when you...",
+      "price": 7.39,
+      "originalPrice": null,
+      "code": "",
+      "url": "https://slickdeals.net/f/20596602-170-count-centrum-men-s-multigummies-multivitamin-assorted-fruit-7-39-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "image": "https://static.slickdealscdn.com/attachment/3/1/5/9/4/1/5/9/300x300/23093763.thumb",
+      "publishedAt": "2026-12-27T23:21:25+00:00",
+      "votesWorks": 0,
+      "votesExpired": 0
+    },
+    {
+      "id": "rss-1997238234",
+      "source": "Amazon",
+      "isMarketplace": false,
+      "category": "Bikes & Outdoor",
+      "title": "Full Body Red Light Therapy Mat, 74\" x 34\", 850nm NIR Red Light Blanket 1800 LEDs, 5 Brightness & 3 Modes, 850nm NIR & 660nm Infrared Red Light Therapy Blanket $239.99",
+      "description": "Woot via Amazon has Full Body Red Light Therapy Mat, 74\" x 34\", 850nm NIR Red Light Blanket for $239.99 https://www.amazon.com/dp/B0HF4QYXQM?",
+      "price": 239.99,
+      "originalPrice": null,
+      "code": "",
+      "url": "https://slickdeals.net/f/20596593-full-body-red-light-therapy-mat-74-x-34-850nm-nir-red-light-blanket-1800-leds-5-brightness-3-modes-850nm-nir-660nm-infrared-red-light-therapy-blanket-239-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "image": "https://static.slickdealscdn.com/attachment/6/2/0/0/0/9/300x300/23093718.thumb",
+      "publishedAt": "2026-12-27T23:14:01+00:00",
+      "votesWorks": 0,
+      "votesExpired": 0
+    },
+    {
+      "id": "rss-6890986684",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -1027,7 +1123,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-8438421885",
+      "id": "rss-4193304748",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -1043,7 +1139,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-9830231132",
+      "id": "rss-3232911070",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -1059,7 +1155,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-3469495324",
+      "id": "rss-4222381980",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Electronics",
@@ -1075,7 +1171,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-9041406574",
+      "id": "rss-6287172306",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Kitchen",
@@ -1091,7 +1187,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-3673733080",
+      "id": "rss-2316319759",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -1107,7 +1203,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-3158330298",
+      "id": "rss-4610626480",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -1123,7 +1219,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-6107999989",
+      "id": "rss-8501702802",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Gaming",
@@ -1139,7 +1235,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-6121506318",
+      "id": "rss-8841901991",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -1155,7 +1251,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-2086514364",
+      "id": "rss-5775587782",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -1171,7 +1267,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-1710293681",
+      "id": "rss-3942390107",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -1187,7 +1283,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-572176899",
+      "id": "rss-3077080148",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Tools",
@@ -1203,7 +1299,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-1005617402",
+      "id": "rss-5876435481",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -1219,7 +1315,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-6666032782",
+      "id": "rss-5315578753",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -1235,7 +1331,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-7536378793",
+      "id": "rss-8199403788",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -1251,7 +1347,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-459794621",
+      "id": "rss-7536255856",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -1267,7 +1363,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-6735306038",
+      "id": "rss-3420233312",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -1283,7 +1379,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-1196607124",
+      "id": "rss-7194428654",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Electronics",
@@ -1299,7 +1395,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-1391718679",
+      "id": "rss-56127756",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -1315,7 +1411,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-2468939001",
+      "id": "rss-3244863548",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Electronics",
@@ -1331,7 +1427,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-9606630891",
+      "id": "rss-949132026",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -1347,7 +1443,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-2609933413",
+      "id": "rss-2000778300",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -1363,55 +1459,23 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-6384632388",
-      "source": "Amazon",
-      "isMarketplace": false,
-      "category": "Electronics",
-      "title": "HP OmniBook 3 17.3 inch Laptop PC, Glacier Silver, 17-dg0099nr | FHD Display, Intel Core Ultra 5 225U, 8 GB RAM, 512 GB SSD, Intel Graphics, Windows 11 Home $558.99",
-      "description": "HP OmniBook 3 17.3 inch Laptop PC, Glacier Silver, 17-dg0099nr | FHD Display, Intel Core Ultra 5 225U, 8 GB RAM, 512 GB SSD, Intel Graphics, Windows 11 Home [amazon.com] $558.99",
-      "price": 558.99,
-      "originalPrice": null,
-      "code": "",
-      "url": "https://slickdeals.net/f/20596350-hp-omnibook-3-17-3-inch-laptop-pc-glacier-silver-17-dg0099nr-fhd-display-intel-core-ultra-5-225u-8-gb-ram-512-gb-ssd-intel-graphics-windows-11-home-558-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "image": "https://static.slickdealscdn.com/attachment/1/1/1/4/0/3/1/6/300x300/23093052.thumb",
-      "publishedAt": "2026-12-27T21:34:57+00:00",
-      "votesWorks": 0,
-      "votesExpired": 0
-    },
-    {
-      "id": "rss-7657385825",
-      "source": "Amazon",
-      "isMarketplace": false,
-      "category": "Electronics",
-      "title": "Baseus PicoGo Pro AH22 100W 3-Port USB-C Wall Charger w/ Smart Display $39.59 + Free Shipping",
-      "description": "Baseus Brand Store via Amazon [amazon.com] has *Baseus PicoGo Pro AH22 100W 3-Port USB-C Wall Charger w/ Smart Display* on sale for $59.99 - 34% off when you 'clip' the coupon on product page =...",
-      "price": 39.59,
-      "originalPrice": null,
-      "code": "",
-      "url": "https://slickdeals.net/f/20596347-baseus-picogo-pro-ah22-100w-3-port-usb-c-wall-charger-w-smart-display-39-59-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "image": "https://static.slickdealscdn.com/attachment/2/1/6/8/2/2/0/300x300/23093040.thumb",
-      "publishedAt": "2026-12-27T21:34:24+00:00",
-      "votesWorks": 0,
-      "votesExpired": 0
-    },
-    {
-      "id": "rss-6671481586",
-      "source": "Amazon",
+      "id": "rss-1342419606",
+      "source": "Walmart",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
-      "title": "HP LaserJet M209d | Monochrome | Laser Printer | Duplex | Fast Black-and-White Printing | Automatic Two-Sided Printing $109",
-      "description": "HP LaserJet M209d | Monochrome | Laser Printer | Duplex | Fast Black-and-White Printing | Automatic Two-Sided Printing [amazon.com] $109.00",
-      "price": 109.0,
+      "title": "$3 WM Cash + 2 x Crest Toothpaste, Plus Baking Soda & Peroxide Whitening Toothpaste, Fresh Mint, 2.4 oz $2",
+      "description": "https://www.walmart.com/ip/736684666 https://www.walmart.com/ip/736684666 Activate WM Cash offer https://www.walmart.com/offer/ite...rId=253751 Get Walmart Cash when your items are delivered....",
+      "price": 3.0,
       "originalPrice": null,
       "code": "",
-      "url": "https://slickdeals.net/f/20596341-hp-laserjet-m209d-monochrome-laser-printer-duplex-fast-black-and-white-printing-automatic-two-sided-printing-109?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "image": "https://static.slickdealscdn.com/attachment/1/1/1/4/0/3/1/6/300x300/23093028.thumb",
-      "publishedAt": "2026-12-27T21:32:19+00:00",
+      "url": "https://slickdeals.net/f/20596614-3-wm-cash-2-x-crest-toothpaste-plus-baking-soda-peroxide-whitening-toothpaste-fresh-mint-2-4-oz-2?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "image": "https://static.slickdealscdn.com/attachment/3/0/4/6/9/6/300x300/23093790.thumb",
+      "publishedAt": "2026-12-27T23:29:43+00:00",
       "votesWorks": 0,
       "votesExpired": 0
     },
     {
-      "id": "rss-8438195741",
+      "id": "rss-7141114064",
       "source": "Walmart",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -1427,7 +1491,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-4507693109",
+      "id": "rss-5524953182",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Kitchen",
@@ -1443,7 +1507,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-2924931468",
+      "id": "rss-3384348797",
       "source": "Walmart",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -1459,7 +1523,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-2412617890",
+      "id": "rss-8415415240",
       "source": "Walmart",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -1475,7 +1539,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-8868903730",
+      "id": "rss-3935857828",
       "source": "Walmart",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -1491,7 +1555,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-8399109916",
+      "id": "rss-2448611438",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Kitchen",
@@ -1507,7 +1571,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-5248280672",
+      "id": "rss-8866884095",
       "source": "Walmart",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -1523,7 +1587,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-5077924243",
+      "id": "rss-8880562089",
       "source": "Walmart",
       "isMarketplace": false,
       "category": "Kitchen",
@@ -1539,7 +1603,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-9706172575",
+      "id": "rss-1322799127",
       "source": "Walmart",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -1555,7 +1619,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-4270125131",
+      "id": "rss-2639306285",
       "source": "Walmart",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -1571,7 +1635,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-6131839069",
+      "id": "rss-583119086",
       "source": "Walmart",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -1587,7 +1651,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-89101",
+      "id": "rss-7087775892",
       "source": "Walmart",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -1603,7 +1667,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-4925236660",
+      "id": "rss-7936197479",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Electronics",
@@ -1619,7 +1683,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-7339374439",
+      "id": "rss-678350256",
       "source": "Walmart",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -1635,7 +1699,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-2970272752",
+      "id": "rss-665000526",
       "source": "Walmart",
       "isMarketplace": false,
       "category": "Electronics",
@@ -1651,7 +1715,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-5310857761",
+      "id": "rss-5796185120",
       "source": "Walmart",
       "isMarketplace": false,
       "category": "Tools",
@@ -1667,7 +1731,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-9023453440",
+      "id": "rss-1294883795",
       "source": "Walmart",
       "isMarketplace": false,
       "category": "Gaming",
@@ -1683,7 +1747,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-2901465554",
+      "id": "rss-5829253307",
       "source": "Walmart",
       "isMarketplace": false,
       "category": "Electronics",
@@ -1699,7 +1763,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-2602064979",
+      "id": "rss-1708374375",
       "source": "Walmart",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -1715,7 +1779,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-2998475623",
+      "id": "rss-1844977694",
       "source": "Walmart",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -1731,7 +1795,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-953637162",
+      "id": "rss-9502960081",
       "source": "Walmart",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -1747,7 +1811,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-4543590143",
+      "id": "rss-2580330616",
       "source": "Walmart",
       "isMarketplace": false,
       "category": "Kitchen",
@@ -1763,7 +1827,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-9573422950",
+      "id": "rss-1641932023",
       "source": "Walmart",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -1779,7 +1843,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-4748084420",
+      "id": "rss-4572165068",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -1795,23 +1859,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-9322287509",
-      "source": "Walmart",
-      "isMarketplace": false,
-      "category": "Electronics",
-      "title": "NIUTA Unisex USB Charging Port Oxford Cloth 15.6\" Laptop Backpack, Blue",
-      "description": "*YMMV* Walmart has: NIUTA Unisex USB Charging Port Oxford Cloth 15.6\" Laptop Backpack for $7.50. Free shipping with Walmart+ Link: https://www.walmart.com/ip/391822822",
-      "price": 7.5,
-      "originalPrice": null,
-      "code": "",
-      "url": "https://slickdeals.net/f/20595135-niuta-unisex-usb-charging-port-oxford-cloth-15-6-laptop-backpack-blue?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "image": "",
-      "publishedAt": "2026-12-27T14:56:07+00:00",
-      "votesWorks": 0,
-      "votesExpired": 0
-    },
-    {
-      "id": "rss-3905166615",
+      "id": "rss-5448698179",
       "source": "Target",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -1827,7 +1875,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-2474338994",
+      "id": "rss-1223640356",
       "source": "Target",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -1843,7 +1891,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-3869960485",
+      "id": "rss-5863665071",
       "source": "Target",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -1859,7 +1907,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-9091971950",
+      "id": "rss-6505730011",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -1875,7 +1923,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-4718335199",
+      "id": "rss-2991988580",
       "source": "Best Buy",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -1891,7 +1939,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-8792968644",
+      "id": "rss-7551143993",
       "source": "Target",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -1907,7 +1955,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-3761550139",
+      "id": "rss-4109161310",
       "source": "Target",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -1923,7 +1971,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-3776206860",
+      "id": "rss-4157380157",
       "source": "Target",
       "isMarketplace": false,
       "category": "Gaming",
@@ -1939,7 +1987,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-1107522527",
+      "id": "rss-2073014194",
       "source": "Target",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -1955,7 +2003,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-9743225088",
+      "id": "rss-7168049812",
       "source": "Target",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -1971,7 +2019,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-7482503225",
+      "id": "rss-4760942620",
       "source": "Target",
       "isMarketplace": false,
       "category": "Kitchen",
@@ -1987,7 +2035,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-248467610",
+      "id": "rss-11806657",
       "source": "Target",
       "isMarketplace": false,
       "category": "Electronics",
@@ -2003,7 +2051,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-4540498060",
+      "id": "rss-449431004",
       "source": "Target",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -2019,7 +2067,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-6062411194",
+      "id": "rss-7465919245",
       "source": "Target",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -2035,7 +2083,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-3417736370",
+      "id": "rss-2282727771",
       "source": "Target",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -2051,7 +2099,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-8779217077",
+      "id": "rss-3087767597",
       "source": "Target",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -2067,7 +2115,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-5941925936",
+      "id": "rss-4791267834",
       "source": "Target",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -2083,7 +2131,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-8948808071",
+      "id": "rss-5061321317",
       "source": "Target",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -2099,7 +2147,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-3097543009",
+      "id": "rss-7441459756",
       "source": "Target",
       "isMarketplace": false,
       "category": "Electronics",
@@ -2115,7 +2163,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-207435569",
+      "id": "rss-9274408828",
       "source": "Target",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -2131,7 +2179,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-4239517179",
+      "id": "rss-4685046288",
       "source": "Target",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -2147,7 +2195,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-3458343403",
+      "id": "rss-140037691",
       "source": "Target",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -2163,7 +2211,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-8477595764",
+      "id": "rss-7040332986",
       "source": "Target",
       "isMarketplace": false,
       "category": "Gaming",
@@ -2179,7 +2227,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-2862782430",
+      "id": "rss-1930655746",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Electronics",
@@ -2195,7 +2243,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-4610841286",
+      "id": "rss-6348975872",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Electronics",
@@ -2211,7 +2259,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-4334134324",
+      "id": "rss-8903154546",
       "source": "Best Buy",
       "isMarketplace": false,
       "category": "Gaming",
@@ -2227,7 +2275,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-2035259692",
+      "id": "rss-8647364617",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Electronics",
@@ -2243,7 +2291,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-5134825243",
+      "id": "rss-3343602835",
       "source": "Best Buy",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -2259,7 +2307,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-4422146940",
+      "id": "rss-2259198943",
       "source": "Best Buy",
       "isMarketplace": false,
       "category": "Electronics",
@@ -2275,7 +2323,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-1226486980",
+      "id": "rss-2508062589",
       "source": "Best Buy",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -2291,7 +2339,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-8255656589",
+      "id": "rss-209654847",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Electronics",
@@ -2307,7 +2355,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-5329835127",
+      "id": "rss-4590190368",
       "source": "Best Buy",
       "isMarketplace": false,
       "category": "Electronics",
@@ -2323,7 +2371,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-2218235626",
+      "id": "rss-3198676442",
       "source": "Best Buy",
       "isMarketplace": false,
       "category": "Electronics",
@@ -2339,7 +2387,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-8610179552",
+      "id": "rss-5157122476",
       "source": "Best Buy",
       "isMarketplace": false,
       "category": "Electronics",
@@ -2355,7 +2403,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-4752628059",
+      "id": "rss-7660579319",
       "source": "Best Buy",
       "isMarketplace": false,
       "category": "Electronics",
@@ -2371,7 +2419,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-6738393393",
+      "id": "rss-6952593429",
       "source": "Best Buy",
       "isMarketplace": false,
       "category": "Electronics",
@@ -2387,7 +2435,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-1840623795",
+      "id": "rss-2163106198",
       "source": "Best Buy",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -2403,7 +2451,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-704773250",
+      "id": "rss-5159430642",
       "source": "Best Buy",
       "isMarketplace": false,
       "category": "Electronics",
@@ -2419,7 +2467,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-1193300775",
+      "id": "rss-9436670858",
       "source": "Best Buy",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -2435,7 +2483,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-9869635491",
+      "id": "rss-5613519728",
       "source": "Best Buy",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -2451,7 +2499,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-8660684784",
+      "id": "rss-6801832609",
       "source": "Best Buy",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -2467,7 +2515,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-5284381466",
+      "id": "rss-3954544637",
       "source": "Best Buy",
       "isMarketplace": false,
       "category": "Electronics",
@@ -2483,7 +2531,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-9024506292",
+      "id": "rss-5627867485",
       "source": "Best Buy",
       "isMarketplace": false,
       "category": "Electronics",
@@ -2499,7 +2547,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-2133395166",
+      "id": "rss-8625223281",
       "source": "Best Buy",
       "isMarketplace": false,
       "category": "Electronics",
@@ -2515,7 +2563,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-5865122821",
+      "id": "rss-9557591045",
       "source": "Best Buy",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -2531,7 +2579,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-7123195753",
+      "id": "rss-6360738660",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Electronics",
@@ -2547,7 +2595,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-666262174",
+      "id": "rss-9892290572",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Electronics",
@@ -2563,7 +2611,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-4105420341",
+      "id": "rss-2000814157",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Electronics",
@@ -2579,7 +2627,23 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-2006520533",
+      "id": "rss-7434388753",
+      "source": "Amazon",
+      "isMarketplace": false,
+      "category": "Electronics",
+      "title": "HP OmniBook 3 17.3 inch Laptop PC, Glacier Silver, 17-dg0099nr | FHD Display, Intel Core Ultra 5 225U, 8 GB RAM, 512 GB SSD, Intel Graphics, Windows 11 Home $558.99",
+      "description": "HP OmniBook 3 17.3 inch Laptop PC, Glacier Silver, 17-dg0099nr | FHD Display, Intel Core Ultra 5 225U, 8 GB RAM, 512 GB SSD, Intel Graphics, Windows 11 Home [amazon.com] $558.99",
+      "price": 558.99,
+      "originalPrice": null,
+      "code": "",
+      "url": "https://slickdeals.net/f/20596350-hp-omnibook-3-17-3-inch-laptop-pc-glacier-silver-17-dg0099nr-fhd-display-intel-core-ultra-5-225u-8-gb-ram-512-gb-ssd-intel-graphics-windows-11-home-558-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "image": "https://static.slickdealscdn.com/attachment/1/1/1/4/0/3/1/6/300x300/23093052.thumb",
+      "publishedAt": "2026-12-27T21:34:57+00:00",
+      "votesWorks": 0,
+      "votesExpired": 0
+    },
+    {
+      "id": "rss-5438741118",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Electronics",
@@ -2595,7 +2659,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-91279383",
+      "id": "rss-7725170177",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Electronics",
@@ -2611,7 +2675,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-504452934",
+      "id": "rss-9434063233",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Electronics",
@@ -2627,7 +2691,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-9938100666",
+      "id": "rss-9311071203",
       "source": "Best Buy",
       "isMarketplace": false,
       "category": "Electronics",
@@ -2643,7 +2707,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-7709771418",
+      "id": "rss-7648247605",
       "source": "Best Buy",
       "isMarketplace": false,
       "category": "Electronics",
@@ -2659,7 +2723,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-4162754650",
+      "id": "rss-4812257088",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Electronics",
@@ -2675,7 +2739,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-631156368",
+      "id": "rss-6710502845",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Kitchen",
@@ -2691,7 +2755,23 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-2325475248",
+      "id": "rss-3063428026",
+      "source": "Walmart",
+      "isMarketplace": false,
+      "category": "Electronics",
+      "title": "NIUTA Unisex USB Charging Port Oxford Cloth 15.6\" Laptop Backpack, Blue",
+      "description": "*YMMV* Walmart has: NIUTA Unisex USB Charging Port Oxford Cloth 15.6\" Laptop Backpack for $7.50. Free shipping with Walmart+ Link: https://www.walmart.com/ip/391822822",
+      "price": 7.5,
+      "originalPrice": null,
+      "code": "",
+      "url": "https://slickdeals.net/f/20595135-niuta-unisex-usb-charging-port-oxford-cloth-15-6-laptop-backpack-blue?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "image": "",
+      "publishedAt": "2026-12-27T14:56:07+00:00",
+      "votesWorks": 0,
+      "votesExpired": 0
+    },
+    {
+      "id": "rss-8197557359",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Electronics",
@@ -2707,7 +2787,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-8291233426",
+      "id": "rss-5020147175",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Electronics",
@@ -2723,7 +2803,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-2738458396",
+      "id": "rss-9136240799",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Electronics",
@@ -2739,7 +2819,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-942198772",
+      "id": "rss-3605452034",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Electronics",
@@ -2755,7 +2835,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-2646088764",
+      "id": "rss-7492364699",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Electronics",
@@ -2771,7 +2851,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-6664753510",
+      "id": "rss-5931921961",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Electronics",
@@ -2787,7 +2867,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-761214115",
+      "id": "rss-4694312195",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Electronics",
@@ -2803,7 +2883,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-798813782",
+      "id": "rss-3259540559",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Tools",
@@ -2819,7 +2899,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-7907705600",
+      "id": "rss-3737628249",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Tools",
@@ -2835,7 +2915,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-8213415267",
+      "id": "rss-1022865082",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Tools",
@@ -2851,7 +2931,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-6082618444",
+      "id": "rss-9369149330",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -2867,7 +2947,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-3666548985",
+      "id": "rss-7309233841",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Tools",
@@ -2883,7 +2963,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-233520122",
+      "id": "rss-3913261096",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Tools",
@@ -2899,7 +2979,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-6369512509",
+      "id": "rss-6855389680",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -2915,7 +2995,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-7471499629",
+      "id": "rss-3048845325",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Tools",
@@ -2931,7 +3011,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-3949384514",
+      "id": "rss-7614906107",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Tools",
@@ -2947,7 +3027,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-6435543800",
+      "id": "rss-6660605681",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Tools",
@@ -2963,7 +3043,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-7841694664",
+      "id": "rss-7909481790",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Tools",
@@ -2979,7 +3059,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-9957283214",
+      "id": "rss-4201141796",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Tools",
@@ -2995,7 +3075,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-8553956498",
+      "id": "rss-3867357055",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Tools",
@@ -3011,7 +3091,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-1928926476",
+      "id": "rss-1825240379",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Tools",
@@ -3027,7 +3107,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-1438597300",
+      "id": "rss-9614598496",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Tools",
@@ -3043,7 +3123,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-7198400163",
+      "id": "rss-9975465382",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Tools",
@@ -3059,7 +3139,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-7698885461",
+      "id": "rss-4702428018",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Tools",
@@ -3075,7 +3155,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-7353093246",
+      "id": "rss-7108870896",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Tools",
@@ -3091,7 +3171,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-6786298950",
+      "id": "rss-4292030171",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -3107,7 +3187,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-7337942717",
+      "id": "rss-5554422073",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Tools",
@@ -3123,7 +3203,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-3357392358",
+      "id": "rss-556530645",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Electronics",
@@ -3139,7 +3219,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-3766007099",
+      "id": "rss-7909712911",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Tools",
@@ -3155,7 +3235,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-5324110122",
+      "id": "rss-8889731133",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Electronics",
@@ -3171,7 +3251,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-586561546",
+      "id": "rss-3083702526",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Tools",
@@ -3187,7 +3267,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-9837212222",
+      "id": "rss-4770405207",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Gaming",
@@ -3203,7 +3283,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-6690688623",
+      "id": "rss-5862171470",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Gaming",
@@ -3219,7 +3299,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-5155339229",
+      "id": "rss-2282190157",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Gaming",
@@ -3235,7 +3315,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-366451024",
+      "id": "rss-4075501604",
       "source": "Best Buy",
       "isMarketplace": false,
       "category": "Gaming",
@@ -3251,7 +3331,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-6815152139",
+      "id": "rss-3738659238",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Gaming",
@@ -3267,7 +3347,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-3649900392",
+      "id": "rss-2208338509",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Gaming",
@@ -3283,7 +3363,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-8084904594",
+      "id": "rss-4460283870",
       "source": "Best Buy",
       "isMarketplace": false,
       "category": "Gaming",
@@ -3299,7 +3379,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-4145391167",
+      "id": "rss-8720019869",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Electronics",
@@ -3315,7 +3395,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-5407534160",
+      "id": "rss-148620560",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Gaming",
@@ -3331,7 +3411,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-4926149177",
+      "id": "rss-1955002069",
       "source": "Best Buy",
       "isMarketplace": false,
       "category": "Gaming",
@@ -3347,7 +3427,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-5595335449",
+      "id": "rss-4317657027",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Gaming",
@@ -3363,7 +3443,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-1041191033",
+      "id": "rss-1237542006",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -3379,7 +3459,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-8060616367",
+      "id": "rss-4245994943",
       "source": "Walmart",
       "isMarketplace": false,
       "category": "Gaming",
@@ -3395,7 +3475,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-7403650818",
+      "id": "rss-2587933184",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Gaming",
@@ -3411,7 +3491,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-1950156318",
+      "id": "rss-5210650776",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Gaming",
@@ -3427,7 +3507,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-3098354086",
+      "id": "rss-1383966698",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Gaming",
@@ -3443,7 +3523,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-291636564",
+      "id": "rss-5272154373",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Electronics",
@@ -3459,7 +3539,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-957713898",
+      "id": "rss-693035371",
       "source": "Walmart",
       "isMarketplace": false,
       "category": "Gaming",
@@ -3475,7 +3555,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-5508711747",
+      "id": "rss-698904592",
       "source": "Best Buy",
       "isMarketplace": false,
       "category": "Gaming",
@@ -3491,7 +3571,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-3267489066",
+      "id": "rss-4668637582",
       "source": "Best Buy",
       "isMarketplace": false,
       "category": "Gaming",
@@ -3507,7 +3587,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-9149362713",
+      "id": "rss-4895203326",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Gaming",
@@ -3523,7 +3603,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-5880492526",
+      "id": "rss-1058804498",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Electronics",
@@ -3539,7 +3619,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-302993597",
+      "id": "rss-2389723571",
       "source": "Best Buy",
       "isMarketplace": false,
       "category": "Gaming",
@@ -3555,7 +3635,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-4786024299",
+      "id": "rss-9887324694",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Bikes & Outdoor",
@@ -3571,7 +3651,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-3172302902",
+      "id": "rss-1543847547",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Gaming",
@@ -3587,7 +3667,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-9351471007",
+      "id": "rss-3460699435",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Electronics",
@@ -3603,7 +3683,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-1296992418",
+      "id": "rss-5000340141",
       "source": "Walmart",
       "isMarketplace": false,
       "category": "Electronics",
@@ -3619,7 +3699,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-5135259367",
+      "id": "rss-2266169438",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Deals",
@@ -3635,7 +3715,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-4946735618",
+      "id": "rss-1138433734",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Electronics",
@@ -3651,7 +3731,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-1643953300",
+      "id": "rss-8165857860",
       "source": "Walmart",
       "isMarketplace": false,
       "category": "Home",
@@ -3667,7 +3747,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-757520391",
+      "id": "rss-6785572280",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Deals",
@@ -3683,7 +3763,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-5286787952",
+      "id": "rss-1078898328",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Deals",
@@ -3699,7 +3779,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-5528746248",
+      "id": "rss-2047911099",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Deals",
@@ -3715,7 +3795,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-8779385027",
+      "id": "rss-3204700876",
       "source": "Walmart",
       "isMarketplace": false,
       "category": "Electronics",
@@ -3731,7 +3811,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-7379360135",
+      "id": "rss-369948236",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Electronics",
@@ -3747,7 +3827,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-2959357494",
+      "id": "rss-3425916888",
       "source": "Walmart",
       "isMarketplace": false,
       "category": "Electronics",
@@ -3763,7 +3843,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-4002454691",
+      "id": "rss-1138963131",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Deals",
@@ -3779,7 +3859,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-6084345949",
+      "id": "rss-4070151978",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Electronics",
@@ -3795,7 +3875,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-6071422523",
+      "id": "rss-6515982978",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Electronics",
@@ -3811,7 +3891,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-3685538559",
+      "id": "rss-1116808033",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Electronics",
@@ -3827,7 +3907,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-1842933303",
+      "id": "rss-5935147134",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Deals",
@@ -3843,7 +3923,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-1784743427",
+      "id": "rss-345595639",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Deals",
@@ -3859,7 +3939,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-1899847878",
+      "id": "rss-8157668744",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Deals",
@@ -3875,7 +3955,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-3347716656",
+      "id": "rss-6916547209",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Deals",
@@ -3891,7 +3971,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-5920119772",
+      "id": "rss-5144795538",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Deals",
@@ -3907,7 +3987,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-5668599326",
+      "id": "rss-366330212",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Deals",
@@ -3923,7 +4003,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-3513074726",
+      "id": "rss-8138542565",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Electronics",
@@ -3939,7 +4019,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-6612111490",
+      "id": "rss-4713640917",
       "source": "Walmart",
       "isMarketplace": false,
       "category": "Electronics",
@@ -3955,7 +4035,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-1586081335",
+      "id": "rss-9871673156",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Deals",
@@ -3971,7 +4051,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-1020005454",
+      "id": "rss-2878185675",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Home",
@@ -3987,7 +4067,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-7093616253",
+      "id": "rss-301314886",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Electronics",
@@ -4003,7 +4083,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-2987681723",
+      "id": "rss-7690863239",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Electronics",
@@ -4019,7 +4099,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-2780673114",
+      "id": "rss-4488650808",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Deals",
@@ -4035,7 +4115,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-5671530672",
+      "id": "rss-362843010",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Electronics",
@@ -4051,7 +4131,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-5730446221",
+      "id": "rss-1776769372",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Deals",
@@ -4067,7 +4147,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-9338135994",
+      "id": "rss-7076724934",
       "source": "Walmart",
       "isMarketplace": false,
       "category": "Electronics",
@@ -4083,7 +4163,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-2403684270",
+      "id": "rss-2289535814",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Electronics",
@@ -4099,7 +4179,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-7129068321",
+      "id": "rss-1577927667",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Deals",
@@ -4115,7 +4195,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-5839731845",
+      "id": "rss-1841069363",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Deals",
@@ -4131,7 +4211,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-429411205",
+      "id": "rss-9906976743",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Deals",
@@ -4147,7 +4227,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-1853769061",
+      "id": "rss-7265034605",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Electronics",
@@ -4163,7 +4243,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-9162668908",
+      "id": "rss-6660108936",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Deals",
@@ -4179,7 +4259,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-5086903584",
+      "id": "rss-9829548618",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Deals",
@@ -4195,7 +4275,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-2848828363",
+      "id": "rss-7800485067",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Deals",
@@ -4211,7 +4291,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-1385516018",
+      "id": "rss-4665741447",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Electronics",
@@ -4227,7 +4307,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-7635191044",
+      "id": "rss-4544405231",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Electronics",
@@ -4243,7 +4323,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-2616748809",
+      "id": "rss-1154244999",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Deals",
@@ -4259,7 +4339,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-6875128455",
+      "id": "rss-2235366932",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Deals",
@@ -4275,7 +4355,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-809320643",
+      "id": "rss-4279746756",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Electronics",
@@ -4291,7 +4371,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-3354717940",
+      "id": "rss-3016765486",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Electronics",
@@ -4307,7 +4387,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-5590485622",
+      "id": "rss-3941359107",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Deals",
@@ -4323,7 +4403,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-3436371321",
+      "id": "rss-1089442361",
       "source": "Other Store",
       "isMarketplace": false,
       "category": "Deals",
@@ -4339,7 +4419,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-8552682409",
+      "id": "rss-1519931519",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Deals",
@@ -4355,7 +4435,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-1836712368",
+      "id": "rss-5491820746",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Deals",
@@ -4371,7 +4451,7 @@
       "votesExpired": 0
     },
     {
-      "id": "rss-986770680",
+      "id": "rss-3019302700",
       "source": "Amazon",
       "isMarketplace": false,
       "category": "Deals",
