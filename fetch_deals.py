@@ -155,7 +155,7 @@ def fetch_rss_deals():
             print(f"[warn] Skipping {feed_name}: {exc}")
             continue
 
-        for item in items[:50]:
+        for item in items[:600]:
             title = strip_html(item.findtext("title") or "")
             link = (item.findtext("link") or "").strip()
             raw_desc = item.findtext("description") or ""
@@ -270,6 +270,7 @@ def push_to_cloudflare(deals):
             headers={
                 "Content-Type": "application/json",
                 "Authorization": f"Bearer {sync_key}",
+                "User-Agent": HEADERS["User-Agent"],
             },
         )
         try:
