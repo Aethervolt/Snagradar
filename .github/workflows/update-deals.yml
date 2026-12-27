@@ -22,6 +22,8 @@ jobs:
           python-version: "3.12"
       - env:
           SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+          CF_WORKER_URL: ${{ secrets.CF_WORKER_URL }}
+          CF_SYNC_KEY: ${{ secrets.CF_SYNC_KEY }}
           FB_LOCATION: "Menifee, CA"
           FB_QUERY: "tools electronics furniture"
         run: python3 fetch_deals.py
