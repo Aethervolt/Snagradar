@@ -1,8 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch real store deals (RSS) and optional Facebook Marketplace listings into deals.json.
-
-Uses only the Python standard library so GitHub Actions runs it with zero pip installs.
-"""
+"""Fetch real store deals + real product images from public RSS feeds (and optional FB Marketplace)."""
 import html
 import json
 import os
@@ -11,15 +8,30 @@ import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 
 RSS_FEEDS = [
-    ("Slickdeals Frontpage", "https://feeds.feedburner.com/SlickdealsnetFP"),
+    ("Slickdeals Frontpage", "https://slickdeals.net/newsearch.php?mode=frontpage&searcharea=deals&searchin=first&rss=1"),
+    ("Slickdeals Popular", "https://slickdeals.net/newsearch.php?mode=popdeals&searcharea=deals&searchin=first&rss=1"),
+    ("Slickdeals Feedburner", "https://feeds.feedburner.com/SlickdealsnetFP"),
     ("DealNews Recent", "https://www.dealnews.com/rss/"),
+    ("TechBargains", "https://www.techbargains.com/rss.xml"),
 ]
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (compatible; SnagRadarBot/1.0; +https://pages.github.com)"
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
 }
+
+CONTENT_NS = "{http://purl.org/rss/1.0/modules/content/}"
+MEDIA_NS = "{http://search.yahoo.com/mrss/}"
+
+
+def normalize_url(u):
+    u = html.unescape((u or "").strip())
+    if u.startswith("//"):
+        return "https:" + u
+    return u if u.startswith("http") else ""
 
 
 def detect_source(text):
@@ -37,17 +49,17 @@ def detect_source(text):
 
 def detect_category(text):
     t = text.lower()
-    if any(k in t for k in ("laptop", "tv", "headphone", "airpod", "ssd", "monitor", "tablet", "phone", "usb", "charger")):
+    if any(k in t for k in ("laptop", "tv", "headphone", "airpod", "ssd", "monitor", "tablet", "phone", "usb", "charger", "speaker")):
         return "Electronics"
     if any(k in t for k in ("xbox", "playstation", "ps5", "nintendo", "switch", "steam", "gaming", "controller")):
         return "Gaming"
-    if any(k in t for k in ("drill", "saw", "dewalt", "milwaukee", "makita", "ryobi", "tool", "wrench")):
+    if any(k in t for k in ("drill", "saw", "dewalt", "milwaukee", "makita", "ryobi", "tool", "wrench", "impact")):
         return "Tools"
-    if any(k in t for k in ("air fryer", "coffee", "blender", "pan", "instant pot", "kitchen", "microwave")):
+    if any(k in t for k in ("air fryer", "coffee", "blender", "pan", "instant pot", "kitchen", "microwave", "oven")):
         return "Kitchen"
     if any(k in t for k in ("bike", "ebike", "tent", "cooler", "patio", "grill", "outdoor", "camp")):
         return "Bikes & Outdoor"
-    if any(k in t for k in ("sofa", "desk", "chair", "sheet", "pillow", "vacuum", "lamp", "mattress", "rug")):
+    if any(k in t for k in ("sofa", "desk", "chair", "sheet", "pillow", "vacuum", "lamp", "mattress", "rug", "couch")):
         return "Home"
     return "Deals"
 
@@ -67,21 +79,53 @@ def extract_code(text):
     if not m:
         return ""
     candidate = m.group(1).upper()
-    if candidate in ("FROM", "WITH", "ONLY", "FREE", "THIS", "YOUR", "SAVE"):
+    if candidate in ("FROM", "WITH", "ONLY", "FREE", "THIS", "YOUR", "SAVE", "OFF", "AND", "FOR"):
         return ""
     return candidate
 
 
-def extract_image(item, raw_desc):
-    ns_media = "{http://search.yahoo.com/mrss/}"
-    for tag in (f"{ns_media}content", f"{ns_media}thumbnail", "enclosure"):
+def find_img_in_html(raw):
+    if not raw:
+        return ""
+    for pat in (
+        r'data-src=["\']([^"\']+)["\']',
+        r'<img[^>]+src=["\']([^"\']+)["\']',
+    ):
+        for m in re.finditer(pat, raw, re.IGNORECASE):
+            u = normalize_url(m.group(1))
+            if u and not any(bad in u.lower() for bad in ("pixel", "1x1", "spacer", "avatar", "feedburner")):
+                return u
+    return ""
+
+
+def extract_image(item, raw_desc, raw_content):
+    for tag in (f"{MEDIA_NS}content", f"{MEDIA_NS}thumbnail", "enclosure"):
         node = item.find(tag)
         if node is not None and node.attrib.get("url"):
-            u = node.attrib["url"]
-            if u.startswith("http"):
+            u = normalize_url(node.attrib["url"])
+            if u:
                 return u
-    img_match = re.search(r'<img[^>]+src=["\'](https?://[^"\']+)["\']', raw_desc or "", re.IGNORECASE)
-    return img_match.group(1) if img_match else ""
+    return find_img_in_html(raw_content) or find_img_in_html(raw_desc)
+
+
+def fetch_og_image(page_url):
+    try:
+        req = urllib.request.Request(page_url, headers=HEADERS)
+        with urllib.request.urlopen(req, timeout=8) as resp:
+            chunk = resp.read(80000).decode("utf-8", errors="ignore")
+        for pat in (
+            r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)["\']',
+            r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image["\']',
+            r'<meta[^>]+name=["\']twitter:image["\'][^>]+content=["\']([^"\']+)["\']',
+        ):
+            m = re.search(pat, chunk, re.IGNORECASE)
+            if m:
+                u = normalize_url(m.group(1))
+                if u:
+                    return u
+    except Exception:
+        pass
+    return ""
 
 
 def strip_html(text):
@@ -93,24 +137,34 @@ def strip_html(text):
 def fetch_rss_deals():
     deals = []
     seen = set()
+    og_budget = 30  # Keep workflow fast while filling missing real store photos
+
     for feed_name, url in RSS_FEEDS:
         try:
             req = urllib.request.Request(url, headers=HEADERS)
             with urllib.request.urlopen(req, timeout=20) as resp:
                 xml_bytes = resp.read()
             root = ET.fromstring(xml_bytes)
+            items = root.findall(".//item")
+            print(f"[ok] {feed_name}: {len(items)} items")
         except Exception as exc:
             print(f"[warn] Skipping {feed_name}: {exc}")
             continue
 
-        for item in root.findall(".//item")[:25]:
+        for item in items[:30]:
             title = strip_html(item.findtext("title") or "")
             link = (item.findtext("link") or "").strip()
             raw_desc = item.findtext("description") or ""
-            desc = strip_html(raw_desc)[:220]
+            raw_content = item.findtext(f"{CONTENT_NS}encoded") or ""
+            desc = strip_html(raw_desc or raw_content)[:220]
             if not title or not link or link in seen:
                 continue
             seen.add(link)
+
+            img_url = extract_image(item, raw_desc, raw_content)
+            if not img_url and og_budget > 0:
+                img_url = fetch_og_image(link)
+                og_budget -= 1
 
             combined = f"{title} {desc} {link}"
             price = extract_price(title) or extract_price(desc)
@@ -118,7 +172,6 @@ def fetch_rss_deals():
             published_at = datetime.now(timezone.utc).isoformat()
             if pub_raw:
                 try:
-                    from email.utils import parsedate_to_datetime
                     published_at = parsedate_to_datetime(pub_raw).astimezone(timezone.utc).isoformat()
                 except Exception:
                     pass
@@ -134,7 +187,7 @@ def fetch_rss_deals():
                 "originalPrice": None,
                 "code": extract_code(combined),
                 "url": link,
-                "image": extract_image(item, raw_desc),
+                "image": img_url,
                 "publishedAt": published_at,
                 "votesWorks": 0,
                 "votesExpired": 0,
@@ -143,7 +196,6 @@ def fetch_rss_deals():
 
 
 def fetch_marketplace_optional():
-    """Optional: pulls Facebook Marketplace listings only if SERPAPI_KEY is set in GitHub Secrets."""
     api_key = os.environ.get("SERPAPI_KEY", "").strip()
     if not api_key:
         return []
@@ -190,7 +242,7 @@ def fetch_marketplace_optional():
             "city": item.get("location") or location,
             "distanceMi": None,
             "url": link,
-            "image": item.get("thumbnail") or "",
+            "image": normalize_url(item.get("thumbnail") or ""),
             "publishedAt": now_iso,
             "votesWorks": 0,
             "votesExpired": 0,
