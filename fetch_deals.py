@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Fetch real store deals + real product images and sync them to deals.json + Cloudflare D1."""
+"""Fetch real store deals (RSS) and optional Facebook Marketplace listings.
+
+Uses only the Python standard library so GitHub Actions runs with zero pip installs.
+"""
 import html
 import json
 import os
@@ -14,20 +17,19 @@ RSS_FEEDS = [
     ("Slickdeals Frontpage", "https://slickdeals.net/newsearch.php?mode=frontpage&searcharea=deals&searchin=first&rss=1"),
     ("Slickdeals Popular", "https://slickdeals.net/newsearch.php?mode=popdeals&searcharea=deals&searchin=first&rss=1"),
     ("Slickdeals Feedburner", "https://feeds.feedburner.com/SlickdealsnetFP"),
+    ("Slickdeals Hot", "https://feeds.feedburner.com/SlickdealsnetHT"),
     ("Slickdeals Amazon", "https://slickdeals.net/newsearch.php?q=amazon&searcharea=deals&searchin=first&rss=1"),
     ("Slickdeals Walmart", "https://slickdeals.net/newsearch.php?q=walmart&searcharea=deals&searchin=first&rss=1"),
     ("Slickdeals Target", "https://slickdeals.net/newsearch.php?q=target&searcharea=deals&searchin=first&rss=1"),
     ("Slickdeals Best Buy", "https://slickdeals.net/newsearch.php?q=best+buy&searcharea=deals&searchin=first&rss=1"),
-    ("Slickdeals Tech", "https://slickdeals.net/newsearch.php?q=electronics+monitor+laptop+tv&searcharea=deals&searchin=first&rss=1"),
-    ("Slickdeals Tools", "https://slickdeals.net/newsearch.php?q=dewalt+milwaukee+ryobi+drill&searcharea=deals&searchin=first&rss=1"),
-    ("Slickdeals Gaming", "https://slickdeals.net/newsearch.php?q=nintendo+ps5+xbox+gaming&searcharea=deals&searchin=first&rss=1"),
-    ("DealNews Recent", "https://www.dealnews.com/rss/"),
+    ("Slickdeals Tech", "https://slickdeals.net/newsearch.php?q=tech&searcharea=deals&searchin=first&rss=1"),
+    ("Slickdeals Tools", "https://slickdeals.net/newsearch.php?q=tools&searcharea=deals&searchin=first&rss=1"),
+    ("Slickdeals Gaming", "https://slickdeals.net/newsearch.php?q=gaming&searcharea=deals&searchin=first&rss=1"),
     ("TechBargains", "https://www.techbargains.com/rss.xml"),
 ]
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
-    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "User-Agent": "Mozilla/5.0 (compatible; SnagRadarBot/1.0; +https://pages.github.com)"
 }
 
 CONTENT_NS = "{http://purl.org/rss/1.0/modules/content/}"
@@ -35,10 +37,12 @@ MEDIA_NS = "{http://search.yahoo.com/mrss/}"
 
 
 def normalize_url(u):
-    u = html.unescape((u or "").strip())
+    if not u:
+        return ""
+    u = html.unescape(u.strip())
     if u.startswith("//"):
         return "https:" + u
-    return u if u.startswith("http") else ""
+    return u if u.startswith(("http://", "https://")) else ""
 
 
 def detect_source(text):
@@ -56,17 +60,17 @@ def detect_source(text):
 
 def detect_category(text):
     t = text.lower()
-    if any(k in t for k in ("laptop", "tv", "headphone", "airpod", "ssd", "monitor", "tablet", "phone", "usb", "charger", "speaker")):
+    if any(k in t for k in ("laptop", "tv", "headphone", "airpod", "ssd", "monitor", "tablet", "phone", "usb", "charger")):
         return "Electronics"
     if any(k in t for k in ("xbox", "playstation", "ps5", "nintendo", "switch", "steam", "gaming", "controller")):
         return "Gaming"
-    if any(k in t for k in ("drill", "saw", "dewalt", "milwaukee", "makita", "ryobi", "tool", "wrench", "impact")):
+    if any(k in t for k in ("drill", "saw", "dewalt", "milwaukee", "makita", "ryobi", "tool", "wrench")):
         return "Tools"
-    if any(k in t for k in ("air fryer", "coffee", "blender", "pan", "instant pot", "kitchen", "microwave", "oven")):
+    if any(k in t for k in ("air fryer", "coffee", "blender", "pan", "instant pot", "kitchen", "microwave")):
         return "Kitchen"
     if any(k in t for k in ("bike", "ebike", "tent", "cooler", "patio", "grill", "outdoor", "camp")):
         return "Bikes & Outdoor"
-    if any(k in t for k in ("sofa", "desk", "chair", "sheet", "pillow", "vacuum", "lamp", "mattress", "rug", "couch")):
+    if any(k in t for k in ("sofa", "desk", "chair", "sheet", "pillow", "vacuum", "lamp", "mattress", "rug")):
         return "Home"
     return "Deals"
 
@@ -81,12 +85,39 @@ def extract_price(text):
         return None
 
 
+def extract_original_price(text, sale_price):
+    if sale_price is None or sale_price <= 0:
+        return None
+    patterns = [
+        r"(?:was|reg\.?|regularly|orig\.?|originally|msrp|list(?:\s+price)?|retail|normally|valued\s+at)\s*[:\s]*\$([0-9]{1,4}(?:,[0-9]{3})*(?:\.[0-9]{2})?)",
+        r"\$([0-9]{1,4}(?:,[0-9]{3})*(?:\.[0-9]{2})?)\s*value\b",
+        r"(?:vs\.?|instead\s+of|down\s+from)\s*\$([0-9]{1,4}(?:,[0-9]{3})*(?:\.[0-9]{2})?)",
+    ]
+    for pat in patterns:
+        m = re.search(pat, text, re.IGNORECASE)
+        if m:
+            val = float(m.group(1).replace(",", ""))
+            if sale_price < val <= sale_price * 10:
+                return round(val, 2)
+    m_save = re.search(
+        r"(?:save\s+\$([0-9]{1,4}(?:,[0-9]{3})*(?:\.[0-9]{2})?)|\$([0-9]{1,4}(?:,[0-9]{3})*(?:\.[0-9]{2})?)\s+off\b)",
+        text,
+        re.IGNORECASE,
+    )
+    if m_save:
+        raw = m_save.group(1) or m_save.group(2)
+        saved = float(raw.replace(",", ""))
+        if 0 < saved <= sale_price * 9:
+            return round(sale_price + saved, 2)
+    return None
+
+
 def extract_code(text):
     m = re.search(r"(?:code|coupon|promo)[:\s]+([A-Z0-9]{4,18})\b", text, re.IGNORECASE)
     if not m:
         return ""
     candidate = m.group(1).upper()
-    if candidate in ("FROM", "WITH", "ONLY", "FREE", "THIS", "YOUR", "SAVE", "OFF", "AND", "FOR"):
+    if candidate in ("FROM", "WITH", "ONLY", "FREE", "THIS", "YOUR", "SAVE"):
         return ""
     return candidate
 
@@ -94,10 +125,13 @@ def extract_code(text):
 def find_img_in_html(raw):
     if not raw:
         return ""
-    for pat in (r'data-src=["\']([^"\']+)["\']', r'<img[^>]+src=["\']([^"\']+)["\']'):
+    for pat in (
+        r'data-src=["\']([^"\']+)["\']',
+        r'<img[^>]+src=["\']([^"\']+)["\']',
+    ):
         for m in re.finditer(pat, raw, re.IGNORECASE):
             u = normalize_url(m.group(1))
-            if u and not any(bad in u.lower() for bad in ("pixel", "1x1", "spacer", "avatar", "feedburner")):
+            if u and not any(bad in u.lower() for bad in ("1x1", "pixel", "spacer", "badge", "sprite")):
                 return u
     return ""
 
@@ -112,24 +146,25 @@ def extract_image(item, raw_desc, raw_content):
     return find_img_in_html(raw_content) or find_img_in_html(raw_desc)
 
 
-def fetch_og_image(page_url):
+def fetch_og_image(url):
     try:
-        req = urllib.request.Request(page_url, headers=HEADERS)
+        req = urllib.request.Request(url, headers=HEADERS)
         with urllib.request.urlopen(req, timeout=8) as resp:
-            chunk = resp.read(80000).decode("utf-8", errors="ignore")
-        for pat in (
+            chunk = resp.read(65536).decode("utf-8", errors="ignore")
+        m = re.search(
             r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)["\']',
-            r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image["\']',
-            r'<meta[^>]+name=["\']twitter:image["\'][^>]+content=["\']([^"\']+)["\']',
-        ):
-            m = re.search(pat, chunk, re.IGNORECASE)
-            if m:
-                u = normalize_url(m.group(1))
-                if u:
-                    return u
+            chunk,
+            re.IGNORECASE,
+        )
+        if not m:
+            m = re.search(
+                r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image["\']',
+                chunk,
+                re.IGNORECASE,
+            )
+        return normalize_url(m.group(1)) if m else ""
     except Exception:
-        pass
-    return ""
+        return ""
 
 
 def strip_html(text):
@@ -141,7 +176,7 @@ def strip_html(text):
 def fetch_rss_deals():
     deals = []
     seen = set()
-    og_budget = 40
+    og_budget = 60
 
     for feed_name, url in RSS_FEEDS:
         try:
@@ -160,7 +195,7 @@ def fetch_rss_deals():
             link = (item.findtext("link") or "").strip()
             raw_desc = item.findtext("description") or ""
             raw_content = item.findtext(f"{CONTENT_NS}encoded") or ""
-            desc = strip_html(raw_desc or raw_content)[:220]
+            desc = strip_html(raw_desc or raw_content)[:260]
             if not title or not link or link in seen:
                 continue
             seen.add(link)
@@ -172,6 +207,7 @@ def fetch_rss_deals():
 
             combined = f"{title} {desc} {link}"
             price = extract_price(title) or extract_price(desc)
+            original_price = extract_original_price(f"{title} {desc}", price)
             pub_raw = (item.findtext("pubDate") or "").strip()
             published_at = datetime.now(timezone.utc).isoformat()
             if pub_raw:
@@ -188,7 +224,7 @@ def fetch_rss_deals():
                 "title": title,
                 "description": desc,
                 "price": price,
-                "originalPrice": None,
+                "originalPrice": original_price,
                 "code": extract_code(combined),
                 "url": link,
                 "image": img_url,
@@ -200,11 +236,12 @@ def fetch_rss_deals():
 
 
 def fetch_marketplace_optional():
+    """Pulls Facebook Marketplace listings only if SERPAPI_KEY is set in GitHub Secrets."""
     api_key = os.environ.get("SERPAPI_KEY", "").strip()
     if not api_key:
         return []
     location = os.environ.get("FB_LOCATION", "Menifee, CA").strip()
-    query = os.environ.get("FB_QUERY", "deals").strip()
+    query = os.environ.get("FB_QUERY", "tools electronics furniture").strip()
     params = urllib.parse.urlencode({
         "engine": "facebook_marketplace",
         "q": query,
@@ -222,7 +259,7 @@ def fetch_marketplace_optional():
 
     out = []
     now_iso = datetime.now(timezone.utc).isoformat()
-    for i, item in enumerate(payload.get("marketplace_results", [])[:20]):
+    for i, item in enumerate(payload.get("marketplace_results", [])[:25]):
         title = item.get("title") or ""
         link = item.get("link") or ""
         if not title:
@@ -246,7 +283,7 @@ def fetch_marketplace_optional():
             "city": item.get("location") or location,
             "distanceMi": None,
             "url": link,
-            "image": normalize_url(item.get("thumbnail") or ""),
+            "image": item.get("thumbnail") or "",
             "publishedAt": now_iso,
             "votesWorks": 0,
             "votesExpired": 0,
@@ -258,7 +295,7 @@ def push_to_cloudflare(deals):
     worker_url = os.environ.get("CF_WORKER_URL", "").strip()
     sync_key = os.environ.get("CF_SYNC_KEY", "").strip()
     if not worker_url or not sync_key:
-        print("[info] CF_WORKER_URL or CF_SYNC_KEY not set; skipping D1 sync")
+        print("[info] CF_WORKER_URL or CF_SYNC_KEY not set; skipping Cloudflare sync")
         return
     for i in range(0, len(deals), 150):
         chunk = deals[i:i + 150]
@@ -275,7 +312,7 @@ def push_to_cloudflare(deals):
         )
         try:
             with urllib.request.urlopen(req, timeout=25) as resp:
-                print(f"[ok] Synced {len(chunk)} deals -> {resp.read().decode('utf-8')}")
+                print(f"[ok] Synced {len(chunk)} deals to Cloudflare ({resp.status})")
         except Exception as exc:
             print(f"[warn] Cloudflare sync failed: {exc}")
 
@@ -295,4 +332,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
