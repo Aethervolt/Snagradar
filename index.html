@@ -1,0 +1,1154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>SnagRadar — Live Store Deals &amp; Coupons</title>
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="SnagRadar" />
+  <meta name="theme-color" content="#7C3AED" />
+  <link rel="icon" type="image/png" href="https://aethervolt.github.io/Snagradar/icon.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="https://aethervolt.github.io/Snagradar/icon.png" />
+  <link rel="apple-touch-icon-precomposed" sizes="180x180" href="https://aethervolt.github.io/Snagradar/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'] },
+          colors: {
+            brand: { 50: '#FFF4EE', 100: '#FFE5D6', 500: '#F2541B', 600: '#DD430E', 700: '#B83408' },
+            fb: { 50: '#EFF6FF', 500: '#1877F2', 600: '#1464D0' }
+          },
+          boxShadow: {
+            card: '0 2px 14px rgba(15, 23, 42, 0.06)',
+            cardHover: '0 10px 28px rgba(15, 23, 42, 0.11)',
+            tab: '0 -4px 24px rgba(15, 23, 42, 0.08)'
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    * { -webkit-tap-highlight-color: transparent; }
+    html, body { max-width: 100%; overflow-x: hidden; }
+    body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; background: #F4F5F7; color: #0F172A; }
+    .hero-gradient { background: linear-gradient(135deg, #FF5A36 0%, #E11D48 48%, #7C3AED 100%); position: relative; overflow: hidden; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .safe-bottom { padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 5rem); }
+    .tab-safe-bottom { padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 0.5rem); }
+    .snowflake { position: absolute; color: rgba(255,255,255,0.55); pointer-events: none; animation: drift linear infinite; user-select: none; }
+    @keyframes drift { 0% { transform: translateY(-14px) rotate(0deg); opacity: 0; } 15% { opacity: 0.7; } 85% { opacity: 0.6; } 100% { transform: translateY(230px) rotate(180deg); opacity: 0; } }
+    @keyframes popIn { 0% { opacity: 0; transform: translateY(10px) scale(0.98); } 100% { opacity: 1; transform: translateY(0) scale(1); } }
+    .modal-pop { animation: popIn 0.2s cubic-bezier(0.16, 1, 0.3, 1); }
+    .line-clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .code-blur { letter-spacing: 0.14em; filter: blur(4px); user-select: none; }
+
+    /* Dark Mode Theme */
+    html.dark body { background: #0B1120; color: #F1F5F9; }
+    html.dark header { background: rgba(15, 23, 42, 0.90) !important; border-color: #1E293B !important; }
+    html.dark nav.md\:hidden { background: rgba(15, 23, 42, 0.95) !important; border-color: #1E293B !important; }
+    html.dark .bg-white,
+    html.dark .bg-white\/90,
+    html.dark .bg-white\/95 { background-color: #111827 !important; }
+    html.dark .bg-slate-50 { background-color: #1E293B !important; }
+    html.dark .bg-slate-100,
+    html.dark .bg-slate-100\/80 { background-color: #1E293B !important; }
+    html.dark .hover\:bg-slate-200:hover { background-color: #334155 !important; }
+    html.dark .border-slate-100,
+    html.dark .border-slate-200,
+    html.dark .border-slate-200\/80 { border-color: #1F2937 !important; }
+    html.dark .text-slate-900 { color: #F8FAFC !important; }
+    html.dark .text-slate-800 { color: #E2E8F0 !important; }
+    html.dark .text-slate-700 { color: #CBD5E1 !important; }
+    html.dark .text-slate-600 { color: #94A3B8 !important; }
+    html.dark .text-slate-500 { color: #94A3B8 !important; }
+    html.dark .text-slate-400 { color: #64748B !important; }
+    html.dark input,
+    html.dark select,
+    html.dark textarea { background-color: #1E293B !important; color: #F1F5F9 !important; border-color: #334155 !important; }
+    html.dark input::placeholder,
+    html.dark textarea::placeholder { color: #64748B !important; }
+    html.dark .shadow-card { box-shadow: 0 2px 16px rgba(0, 0, 0, 0.35); }
+    html.dark .shadow-cardHover:hover { box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); }
+    html.dark .bg-fb-50 { background-color: rgba(24, 119, 242, 0.16) !important; }
+    html.dark .bg-brand-50,
+    html.dark .bg-orange-50 { background-color: rgba(242, 84, 27, 0.14) !important; }
+    html.dark .bg-emerald-50 { background-color: rgba(16, 185, 129, 0.14) !important; }
+    html.dark .border-emerald-200 { border-color: rgba(16, 185, 129, 0.3) !important; }
+    html.dark .border-orange-200 { border-color: rgba(242, 84, 27, 0.35) !important; }
+    html.dark .bg-amber-50 { background-color: rgba(245, 158, 11, 0.16) !important; }
+    html.dark .text-amber-800 { color: #FCD34D !important; }
+    html.dark #brandHomeBtn .hero-gradient span,
+    html.dark .hero-gradient .text-white { color: #FFFFFF !important; }
+    html.dark .desktop-tab.bg-white { background-color: #334155 !important; color: #FFFFFF !important; }
+    html.dark img.deal-img,
+    html.dark #modalImg { background-color: #0F172A !important; border-color: #1F2937 !important; }
+    html.dark #darkModeToggleBtn { background-color: #1E293B !important; color: #FBBF24 !important; }
+
+  </style>
+</head>
+<body class="min-h-screen antialiased">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-30 bg-white/90 backdrop-blur-md border-b border-slate-200/80" style="padding-top: env(safe-area-inset-top, 0px);">
+    <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-3">
+      <button id="brandHomeBtn" type="button" class="flex items-center gap-2.5 shrink-0 focus:outline-none">
+        <div class="w-9 h-9 rounded-xl hero-gradient flex items-center justify-center shadow-sm shrink-0">
+          <svg class="w-6 h-6" viewBox="0 0 180 180" fill="none" aria-hidden="true">
+            <path d="M126 54 A48 48 0 0 1 136 92" stroke="rgba(255,255,255,0.5)" stroke-width="11" stroke-linecap="round"/>
+            <path d="M52 94 L94 52 L126 54 L128 86 L86 128 Z" fill="#ffffff"/>
+            <circle cx="109" cy="71" r="9" fill="#7C3AED"/>
+          </svg>
+        </div>
+        <div class="text-left leading-tight">
+          <div class="font-extrabold text-lg tracking-tight text-slate-900">Snag<span class="text-violet-600">Radar</span></div>
+          <div class="text-[10px] font-semibold text-slate-500 uppercase tracking-wider">Live Store Deals Feed</div>
+        </div>
+      </button>
+
+      <nav class="hidden md:flex items-center bg-slate-100 p-1 rounded-full gap-1" aria-label="Primary navigation">
+        <button data-tab="deals" class="desktop-tab px-4 py-1.5 rounded-full text-sm font-semibold transition flex items-center gap-1.5">
+          <i data-lucide="flame" class="w-4 h-4"></i> Deals
+        </button>
+          <button data-tab="saved" class="desktop-tab px-4 py-1.5 rounded-full text-sm font-semibold transition flex items-center gap-1.5">
+          <i data-lucide="bookmark" class="w-4 h-4"></i> Saved
+          <span id="savedBadgeDesktop" class="hidden ml-0.5 text-[11px] font-bold bg-brand-500 text-white px-1.5 rounded-full">0</span>
+        </button>
+        <button data-tab="community" class="desktop-tab px-4 py-1.5 rounded-full text-sm font-semibold transition flex items-center gap-1.5">
+          <i data-lucide="users" class="w-4 h-4"></i> Community
+        </button>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <button id="feedSettingsBtn" type="button" title="Live Feed Settings" class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-emerald-50 text-emerald-700 hover:bg-emerald-100 transition text-xs font-bold">
+          <i data-lucide="refresh-cw" class="w-3.5 h-3.5"></i>
+          <span id="feedStatusShort" class="hidden sm:inline">Live Feed</span>
+        </button>
+        <button id="darkModeToggleBtn" type="button" title="Toggle Dark Mode" aria-label="Toggle Dark Mode" class="p-2 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 transition">
+          <i id="darkModeIcon" data-lucide="moon" class="w-4 h-4"></i>
+        </button>
+        <button id="festiveToggleBtn" type="button" title="Toggle Holiday Theme" class="p-2 rounded-full bg-slate-100 hover:bg-orange-100 text-slate-600 hover:text-brand-500 transition">
+          <i data-lucide="sparkles" class="w-4 h-4"></i>
+        </button>
+        <button id="openAddModalBtn" type="button" class="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-brand-500 hover:bg-brand-600 text-white text-xs font-bold shadow-sm transition">
+          <i data-lucide="plus" class="w-4 h-4"></i>
+          <span class="hidden sm:inline">Add Deal</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 pt-4 safe-bottom md:pb-12">
+
+    <!-- ==================== DEALS TAB ==================== -->
+    <section id="view-deals" class="tab-view space-y-5">
+      <div class="hero-gradient rounded-3xl p-4 sm:p-7 text-white shadow-card relative">
+        <div id="snowLayer" class="absolute inset-0 overflow-hidden pointer-events-none"></div>
+        <div class="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-3.5 md:gap-5">
+          <div class="space-y-2.5 max-w-xl">
+            <div class="inline-flex items-center gap-2 bg-white/20 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-semibold">
+              <span class="w-2 h-2 rounded-full bg-emerald-300 animate-pulse"></span>
+              <span id="feedBannerStatus">Ready for Live deals.json Feed</span>
+            </div>
+            <h1 class="text-2xl sm:text-4xl font-black tracking-tight leading-tight flex items-center gap-2 flex-wrap">
+              <span class="relative inline-flex items-center">
+                <svg id="santaHatSvg" class="w-7 h-7 -top-4 -left-3 absolute -rotate-12 pointer-events-none" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                  <path d="M12 40C14 19 31 9 47 19C52 22 55 29 56 36L12 40Z" fill="#DC2626"/>
+                  <ellipse cx="32" cy="40" rx="24" ry="7" fill="#FFFFFF"/>
+                  <circle cx="55" cy="36" r="6" fill="#FFFFFF"/>
+                </svg>
+                Real Store Deals
+              </span>
+              <span>zero AI photos</span>
+            </h1>
+            <p class="text-white/90 text-sm sm:text-base leading-relaxed">
+              Automatically displays real product photos, live prices, original prices, and promo links from <code class="bg-white/20 px-1.5 py-0.5 rounded font-mono text-xs">deals.json</code> powered by free GitHub Actions.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-2 md:grid-cols-1 gap-2.5 shrink-0 md:w-48">
+            <div class="bg-white/15 backdrop-blur-sm rounded-2xl p-3 border border-white/15">
+              <div class="text-[11px] font-medium text-white/80">Loaded Deals</div>
+              <div id="statTotalDeals" class="text-xl sm:text-2xl font-black">0</div>
+            </div>
+            <div class="bg-white/15 backdrop-blur-sm rounded-2xl p-3 border border-white/15">
+              <div class="text-[11px] font-medium text-white/80">Last Updated</div>
+              <div id="statUpdated" class="text-xs sm:text-sm font-black leading-tight mt-0.5">—</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Search + Filters -->
+      <div class="bg-white rounded-2xl p-3 sm:p-4 shadow-card space-y-3">
+        <div class="flex flex-col sm:flex-row gap-2.5">
+          <div class="relative flex-1">
+            <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+            <input id="searchInput" type="search" placeholder="Search deals, brands, or stores..." class="w-full pl-10 pr-9 py-2.5 bg-slate-100 rounded-xl text-sm font-medium placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-500/40 focus:bg-white transition" />
+            <button id="clearSearchBtn" type="button" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 p-1" aria-label="Clear search">
+              <i data-lucide="x" class="w-4 h-4"></i>
+            </button>
+          </div>
+          <div class="flex items-center gap-2">
+            <select id="sortSelect" aria-label="Sort deals" class="flex-1 sm:flex-none bg-slate-100 rounded-xl px-3.5 py-2.5 text-sm font-semibold text-slate-700 focus:outline-none focus:ring-2 focus:ring-brand-500/40 cursor-pointer">
+              <option value="newest">Sort: Newest First</option>
+              <option value="savings">Sort: Top Savings ($)</option>
+              <option value="percent">Sort: Highest % Off</option>
+              <option value="price_asc">Sort: Lowest Price</option>
+            </select>
+            <button id="resetFiltersBtn" type="button" class="hidden px-3 py-2.5 rounded-xl bg-orange-50 text-brand-600 text-xs font-bold hover:bg-orange-100 transition whitespace-nowrap">Reset</button>
+          </div>
+        </div>
+        <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-0.5" id="sourceFilterRow"></div>
+        <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5" id="categoryFilterRow"></div>
+      </div>
+
+      <!-- Empty / Ready State -->
+      <div id="dealsEmpty" class="hidden bg-white rounded-3xl p-8 sm:p-10 text-center shadow-card space-y-4">
+        <div class="w-14 h-14 rounded-2xl bg-orange-50 text-brand-500 flex items-center justify-center mx-auto">
+          <i data-lucide="rss" class="w-7 h-7"></i>
+        </div>
+        <div class="max-w-md mx-auto space-y-1.5">
+          <h3 id="emptyHeading" class="font-extrabold text-lg text-slate-900">No live feed loaded yet</h3>
+          <p id="emptySubtext" class="text-sm text-slate-500 leading-relaxed">
+            No AI-generated photos or fake products are preloaded here. Once you deploy this app on GitHub Pages with the included <code class="bg-slate-100 px-1 rounded">deals.json</code> workflow (or paste a live feed URL / add a deal manually), real store photos and deals appear automatically.
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center justify-center gap-2.5">
+          <button id="emptyFeedBtn" type="button" class="px-4 py-2.5 rounded-full bg-brand-500 hover:bg-brand-600 text-white text-sm font-bold transition inline-flex items-center gap-1.5">
+            <i data-lucide="refresh-cw" class="w-4 h-4"></i> Connect Live Feed
+          </button>
+          <button id="emptyAddBtn" type="button" class="px-4 py-2.5 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-800 text-sm font-bold transition inline-flex items-center gap-1.5">
+            <i data-lucide="plus" class="w-4 h-4"></i> Add Real Deal Manually
+          </button>
+          <button id="emptyResetBtn" type="button" class="hidden px-4 py-2.5 rounded-full bg-slate-100 hover:bg-slate-200 text-sm font-semibold text-slate-700 transition">Clear Filters</button>
+        </div>
+      </div>
+
+      <!-- Deals Grid -->
+      <div id="dealsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    </section>
+
+
+    <!-- ==================== SAVED TAB ==================== -->
+    <section id="view-saved" class="tab-view hidden space-y-5">
+      <div class="bg-white rounded-3xl p-5 sm:p-6 shadow-card flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <h2 class="text-2xl font-black text-slate-900">Saved Watchlist</h2>
+          <p class="text-sm text-slate-500 mt-0.5">Track your favorite real store deals and promo codes in one place.</p>
+        </div>
+        <div class="flex items-center gap-3">
+          <div class="bg-emerald-50 border border-emerald-200 rounded-2xl px-4 py-2.5 text-center">
+            <div class="text-[11px] font-bold text-emerald-700 uppercase tracking-wide">Potential Savings</div>
+            <div id="savedTotalSavings" class="text-2xl font-black text-emerald-600">$0</div>
+          </div>
+          <div class="bg-orange-50 border border-orange-200 rounded-2xl px-4 py-2.5 text-center">
+            <div class="text-[11px] font-bold text-brand-700 uppercase tracking-wide">Saved Items</div>
+            <div id="savedTotalCount" class="text-2xl font-black text-brand-600">0</div>
+          </div>
+        </div>
+      </div>
+      <div id="savedGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+      <div id="savedEmpty" class="bg-white rounded-3xl p-10 text-center shadow-card">
+        <div class="w-12 h-12 rounded-full bg-slate-100 text-slate-400 flex items-center justify-center mx-auto mb-3">
+          <i data-lucide="bookmark" class="w-6 h-6"></i>
+        </div>
+        <h3 class="font-bold text-slate-900">No saved deals yet</h3>
+        <p class="text-sm text-slate-500 mt-1">Bookmark any deal to track it here.</p>
+      </div>
+    </section>
+
+    <!-- ==================== COMMUNITY TAB ==================== -->
+    <section id="view-community" class="tab-view hidden space-y-5">
+      <div class="bg-white rounded-3xl p-5 sm:p-6 shadow-card flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <h2 class="text-2xl font-black text-slate-900">Community Deal Feed</h2>
+          <p class="text-sm text-slate-500 mt-0.5">Verify promo codes, flag expired drops, and post real deals with store photos.</p>
+        </div>
+        <button id="communityPostBtn" type="button" class="inline-flex items-center justify-center gap-2 bg-brand-500 hover:bg-brand-600 text-white px-5 py-2.5 rounded-full font-bold text-sm shadow-sm transition">
+          <i data-lucide="plus-circle" class="w-4 h-4"></i> Share a Deal
+        </button>
+      </div>
+      <div id="communityList" class="space-y-3"></div>
+    </section>
+  </main>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="md:hidden fixed bottom-0 left-0 right-0 z-30 bg-white/95 backdrop-blur-md border-t border-slate-200 shadow-tab tab-safe-bottom" aria-label="Mobile navigation">
+    <div class="grid grid-cols-3 px-2 pt-1.5">
+      <button data-tab="deals" class="mobile-tab flex flex-col items-center gap-0.5 py-1 text-[11px] font-semibold">
+        <i data-lucide="flame" class="w-5 h-5"></i><span>Deals</span>
+      </button>
+      <button data-tab="saved" class="mobile-tab relative flex flex-col items-center gap-0.5 py-1 text-[11px] font-semibold">
+        <i data-lucide="bookmark" class="w-5 h-5"></i><span>Saved</span>
+        <span id="savedBadgeMobile" class="hidden absolute top-0.5 right-5 text-[10px] font-bold bg-brand-500 text-white min-w-[16px] h-4 px-1 rounded-full flex items-center justify-center">0</span>
+      </button>
+      <button data-tab="community" class="mobile-tab flex flex-col items-center gap-0.5 py-1 text-[11px] font-semibold">
+        <i data-lucide="users" class="w-5 h-5"></i><span>Community</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ==================== FEED SETTINGS MODAL ==================== -->
+  <div id="feedModal" class="hidden fixed inset-0 z-50 bg-slate-900/55 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
+    <div class="modal-pop bg-white w-full sm:max-w-lg rounded-t-3xl sm:rounded-3xl p-5 space-y-4 shadow-2xl">
+      <div class="flex items-center justify-between">
+        <h3 class="text-xl font-black text-slate-900">Live Feed Connector</h3>
+        <button id="closeFeedBtn" type="button" class="p-2 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700" aria-label="Close">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <p class="text-xs text-slate-600 leading-relaxed">
+        When hosted on GitHub Pages, this app automatically fetches <code class="bg-slate-100 px-1 rounded">./deals.json</code> updated by your free GitHub Actions script. You can also paste any public CORS-enabled <code class="bg-slate-100 px-1 rounded">deals.json</code> URL below (for example your raw GitHub Pages link).
+      </p>
+      <div>
+        <label for="feedUrlInput" class="block text-xs font-bold text-slate-600 mb-1">Feed JSON URL</label>
+        <input id="feedUrlInput" type="text" placeholder="./deals.json" class="w-full px-3.5 py-2.5 bg-slate-100 rounded-xl text-sm font-mono focus:outline-none focus:ring-2 focus:ring-brand-500/40" />
+      </div>
+      <div id="feedMsg" class="text-xs font-semibold text-slate-500"></div>
+      <div class="flex gap-2">
+        <button id="reloadFeedBtn" type="button" class="flex-1 py-2.5 rounded-xl bg-brand-500 hover:bg-brand-600 text-white font-bold text-sm transition flex items-center justify-center gap-1.5">
+          <i data-lucide="refresh-cw" class="w-4 h-4"></i> Load Live Feed
+        </button>
+        <button id="resetFeedUrlBtn" type="button" class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs transition">Default</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== DEAL DETAIL MODAL ==================== -->
+  <div id="detailModal" class="hidden fixed inset-0 z-50 bg-slate-900/55 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
+    <div class="modal-pop bg-white w-full sm:max-w-lg rounded-t-3xl sm:rounded-3xl max-h-[90vh] overflow-y-auto shadow-2xl">
+      <div class="relative">
+        <img id="modalImg" src="" alt="" referrerpolicy="no-referrer" class="w-full h-56 object-contain bg-white border-b border-slate-100" />
+        <button id="closeDetailBtn" type="button" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-white/95 hover:bg-white text-slate-800 shadow flex items-center justify-center" aria-label="Close modal">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+        <div id="modalBadgeRow" class="absolute bottom-3 left-3 flex items-center gap-2"></div>
+      </div>
+      <div class="p-5 space-y-4">
+        <div>
+          <div class="flex items-start justify-between gap-3">
+            <h3 id="modalTitle" class="text-xl font-extrabold text-slate-900 leading-snug"></h3>
+            <button id="modalSaveBtn" type="button" class="shrink-0 p-2 rounded-full bg-slate-100 hover:bg-orange-50 transition" aria-label="Save deal">
+              <i data-lucide="bookmark" class="w-5 h-5"></i>
+            </button>
+          </div>
+          <p id="modalDesc" class="text-sm text-slate-600 mt-1.5 leading-relaxed"></p>
+        </div>
+
+        <div class="flex items-baseline justify-between bg-slate-50 rounded-2xl p-3.5">
+          <div>
+            <div class="flex items-baseline gap-2">
+              <span id="modalPrice" class="text-2xl font-black text-slate-900"></span>
+              <span id="modalOriginalPrice" class="text-sm font-semibold text-slate-400 line-through"></span>
+            </div>
+            <div id="modalMeta" class="text-xs text-slate-500 mt-0.5"></div>
+          </div>
+          <span id="modalSavingsPill" class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-700 font-extrabold text-xs"></span>
+        </div>
+
+        <div id="modalActionArea"></div>
+
+        <div>
+          <label for="modalNoteInput" class="block text-xs font-bold text-slate-600 uppercase tracking-wide mb-1">Personal Note</label>
+          <div class="flex gap-2">
+            <input id="modalNoteInput" type="text" placeholder="e.g. Message seller Friday or watch price..." class="flex-1 px-3.5 py-2 bg-slate-100 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-brand-500/40" />
+            <button id="modalSaveNoteBtn" type="button" class="px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold transition">Save</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== ADD / IMPORT DEAL MODAL ==================== -->
+  <div id="addModal" class="hidden fixed inset-0 z-50 bg-slate-900/55 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
+    <div class="modal-pop bg-white w-full sm:max-w-lg rounded-t-3xl sm:rounded-3xl max-h-[90vh] overflow-y-auto shadow-2xl p-5 space-y-4">
+      <div class="flex items-center justify-between">
+        <h3 class="text-xl font-black text-slate-900">Add Deal or Import JSON</h3>
+        <button id="closeAddBtn" type="button" class="p-2 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700" aria-label="Close">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <div class="grid grid-cols-2 bg-slate-100 p-1 rounded-xl gap-1">
+        <button id="addModeFormBtn" type="button" class="py-1.5 rounded-lg text-xs font-bold bg-white shadow-sm text-slate-900 transition">Single Deal + Photo URL</button>
+        <button id="addModeJsonBtn" type="button" class="py-1.5 rounded-lg text-xs font-bold text-slate-600 transition">Import JSON Array</button>
+      </div>
+
+      <form id="addDealForm" class="space-y-3">
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label for="addSource" class="block text-xs font-bold text-slate-600 mb-1">Source</label>
+            <select id="addSource" class="w-full px-3 py-2 bg-slate-100 rounded-xl text-sm font-medium focus:outline-none focus:ring-2 focus:ring-brand-500/40">
+              <option value="Amazon">Amazon</option>
+              <option value="Walmart">Walmart</option>
+              <option value="Target">Target</option>
+              <option value="Best Buy">Best Buy</option>
+              <option value="Other Store">Other Store</option>
+            </select>
+          </div>
+          <div>
+            <label for="addCategory" class="block text-xs font-bold text-slate-600 mb-1">Category</label>
+            <select id="addCategory" class="w-full px-3 py-2 bg-slate-100 rounded-xl text-sm font-medium focus:outline-none focus:ring-2 focus:ring-brand-500/40">
+              <option value="Electronics">Electronics</option>
+              <option value="Home">Home</option>
+              <option value="Tools">Tools</option>
+              <option value="Bikes & Outdoor">Bikes &amp; Outdoor</option>
+              <option value="Kitchen">Kitchen</option>
+              <option value="Gaming">Gaming</option>
+              <option value="Deals">Deals</option>
+            </select>
+          </div>
+        </div>
+        <div>
+          <label for="addTitle" class="block text-xs font-bold text-slate-600 mb-1">Product / Listing Title *</label>
+          <input id="addTitle" required type="text" placeholder="Exact product title from store" class="w-full px-3.5 py-2 bg-slate-100 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-brand-500/40" />
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label for="addPrice" class="block text-xs font-bold text-slate-600 mb-1">Sale / Asking Price ($) *</label>
+            <input id="addPrice" required type="number" step="0.01" min="0" placeholder="99.99" class="w-full px-3.5 py-2 bg-slate-100 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-brand-500/40" />
+          </div>
+          <div>
+            <label for="addRetail" class="block text-xs font-bold text-slate-600 mb-1">Retail Price ($)</label>
+            <input id="addRetail" type="number" step="0.01" min="0" placeholder="Optional" class="w-full px-3.5 py-2 bg-slate-100 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-brand-500/40" />
+          </div>
+        </div>
+        <div>
+          <label for="addImage" class="block text-xs font-bold text-slate-600 mb-1">Real Store Image URL (paste right-click image link)</label>
+          <input id="addImage" type="url" placeholder="https://m.media-amazon.com/images/..." class="w-full px-3.5 py-2 bg-slate-100 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-brand-500/40" />
+        </div>
+        <div id="addPromoRow" class="hidden">
+          <label for="addCode" class="block text-xs font-bold text-slate-600 mb-1">Promo Code (optional)</label>
+          <input id="addCode" type="text" placeholder="SAVE25NOW" class="w-full px-3.5 py-2 bg-slate-100 rounded-xl text-sm font-mono uppercase focus:outline-none focus:ring-2 focus:ring-brand-500/40" />
+        </div>
+        <div id="addFbFields" class="grid grid-cols-2 gap-3">
+          <div>
+            <label for="addCondition" class="block text-xs font-bold text-slate-600 mb-1">Condition</label>
+            <select id="addCondition" class="w-full px-3 py-2 bg-slate-100 rounded-xl text-sm font-medium focus:outline-none focus:ring-2 focus:ring-fb-500/40">
+              <option value="New">New</option>
+              <option value="Like New" selected>Like New</option>
+              <option value="Good">Good</option>
+            </select>
+          </div>
+          <div>
+            <label for="addDistance" class="block text-xs font-bold text-slate-600 mb-1">Distance (mi)</label>
+            <input id="addDistance" type="number" min="0" max="100" value="5" class="w-full px-3.5 py-2 bg-slate-100 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-fb-500/40" />
+          </div>
+        </div>
+        <div>
+          <label for="addUrl" class="block text-xs font-bold text-slate-600 mb-1">Listing / Store URL</label>
+          <input id="addUrl" type="url" placeholder="https://..." class="w-full px-3.5 py-2 bg-slate-100 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-brand-500/40" />
+        </div>
+        <div>
+          <label for="addDesc" class="block text-xs font-bold text-slate-600 mb-1">Notes / Description</label>
+          <textarea id="addDesc" rows="2" placeholder="Pickup location, coupon details..." class="w-full px-3.5 py-2 bg-slate-100 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-brand-500/40"></textarea>
+        </div>
+        <button type="submit" class="w-full py-3 rounded-2xl bg-brand-500 hover:bg-brand-600 text-white font-extrabold text-sm shadow-sm transition">Save Deal</button>
+      </form>
+
+      <div id="addJsonPanel" class="hidden space-y-3">
+        <p class="text-xs text-slate-600 leading-relaxed">
+          Paste a JSON array of real deals (from <code class="bg-slate-100 px-1 rounded">deals.json</code> or an export). Fields: <code class="bg-slate-100 px-1 rounded">title</code>, <code class="bg-slate-100 px-1 rounded">price</code>, <code class="bg-slate-100 px-1 rounded">originalPrice</code>, <code class="bg-slate-100 px-1 rounded">source</code>, <code class="bg-slate-100 px-1 rounded">image</code>, <code class="bg-slate-100 px-1 rounded">url</code>, <code class="bg-slate-100 px-1 rounded">code</code>.
+        </p>
+        <textarea id="jsonImportArea" rows="6" class="w-full p-3 bg-slate-100 rounded-xl text-xs font-mono focus:outline-none focus:ring-2 focus:ring-fb-500/40" placeholder='[{"title":"...","price":99,"source":"Amazon","image":"https://...","url":"https://..."}]'></textarea>
+        <button id="runJsonImportBtn" type="button" class="w-full py-2.5 rounded-xl bg-fb-500 hover:bg-fb-600 text-white font-bold text-xs transition">Import Real Listings</button>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Toast -->
+  <div id="toast" class="pointer-events-none fixed left-1/2 -translate-x-1/2 bottom-24 md:bottom-8 z-[60] opacity-0 transition-all duration-200 translate-y-2">
+    <div id="toastInner" class="bg-slate-900 text-white text-xs font-bold px-4 py-2.5 rounded-full shadow-xl flex items-center gap-2 whitespace-nowrap"></div>
+  </div>
+
+  <script>
+    (function () {
+      const STORAGE_KEY = 'snagradar_live_v1';
+      const DEFAULT_FEED_URL = './deals.json';
+
+      const SOURCES = ['All', 'Amazon', 'Walmart', 'Target', 'Best Buy', 'Other Store'];
+      const CATEGORIES = ['All', 'Electronics', 'Home', 'Tools', 'Bikes & Outdoor', 'Kitchen', 'Gaming', 'Deals'];
+
+      function placeholderThumb(source) {
+        const colors = {
+          'Facebook Marketplace': ['#EFF6FF', '#1877F2', 'FB'],
+          'Amazon': ['#FFFBEB', '#D97706', 'AMZ'],
+          'Walmart': ['#EFF6FF', '#1D4ED8', 'WMT'],
+          'Target': ['#FEF2F2', '#DC2626', 'TGT'],
+          'Best Buy': ['#FEFCE8', '#CA8A04', 'BBY']
+        };
+        const [bg, fg, tag] = colors[source] || ['#F1F5F9', '#475569', 'DEAL'];
+        const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480"><rect width="640" height="480" fill="${bg}"/><text x="320" y="255" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="64" font-weight="900" fill="${fg}" opacity="0.35">${tag}</text><text x="320" y="305" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="600" fill="${fg}" opacity="0.5">No Store Photo</text></svg>`;
+        return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+      }
+
+      const defaultState = {
+        activeTab: 'deals',
+        sourceFilter: 'All',
+        categoryFilter: 'All',
+        sortBy: 'newest',
+        searchQuery: '',
+        locationCity: 'Menifee, CA',
+        mpRadius: 25,
+        mpCondition: 'all',
+        mpMaxPrice: '',
+        mpQuery: '',
+        festiveMode: true,
+        darkMode: (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches),
+        feedUrl: DEFAULT_FEED_URL,
+        savedIds: [],
+        revealedIds: [],
+        notes: {},
+        userVotes: {},
+        customDeals: []
+      };
+
+      function loadState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return Object.assign({}, defaultState);
+          return Object.assign({}, defaultState, JSON.parse(raw));
+        } catch (e) {
+          return Object.assign({}, defaultState);
+        }
+      }
+
+      let state = loadState();
+      let feedDeals = [];
+      let feedUpdatedAt = null;
+      let feedLoadedOk = false;
+      let currentModalDealId = null;
+      let toastTimer = null;
+
+      function saveState() {
+        try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+      }
+
+      function allDeals() {
+        return [...state.customDeals, ...feedDeals];
+      }
+
+      function escapeHtml(str) {
+        return String(str || '').replace(/[&<>"']/g, s => ({
+          '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+        })[s]);
+      }
+
+      function pctOff(deal) {
+        if (!deal.originalPrice || deal.originalPrice <= 0 || deal.price == null || deal.price >= deal.originalPrice) return 0;
+        return Math.round(((deal.originalPrice - deal.price) / deal.originalPrice) * 100);
+      }
+
+      function dollarSaved(deal) {
+        if (deal.price == null || !deal.originalPrice) return 0;
+        return Math.max(0, Number(deal.originalPrice) - Number(deal.price));
+      }
+
+      function formatMoney(n) {
+        if (n == null || n === '' || isNaN(Number(n))) return 'See Deal';
+        const val = Number(n);
+        return val % 1 === 0 ? '$' + val.toLocaleString() : '$' + val.toFixed(2);
+      }
+
+      function timeAgo(isoOrHours) {
+        if (typeof isoOrHours === 'number') return isoOrHours === 0 ? 'Just added' : isoOrHours + 'h ago';
+        if (!isoOrHours) return 'Recent';
+        const diffMin = Math.max(0, Math.round((Date.now() - Date.parse(isoOrHours)) / 60000));
+        if (isNaN(diffMin)) return 'Recent';
+        if (diffMin < 60) return diffMin <= 1 ? 'Just now' : diffMin + 'm ago';
+        const h = Math.round(diffMin / 60);
+        if (h < 24) return h + 'h ago';
+        return Math.round(h / 24) + 'd ago';
+      }
+
+      function showToast(msg, icon = 'check-circle') {
+        const toast = document.getElementById('toast');
+        document.getElementById('toastInner').innerHTML = `<i data-lucide="${icon}" class="w-4 h-4 text-emerald-400"></i><span>${escapeHtml(msg)}</span>`;
+        refreshIcons();
+        toast.classList.remove('opacity-0', 'translate-y-2');
+        toast.classList.add('opacity-100', 'translate-y-0');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toast.classList.remove('opacity-100', 'translate-y-0');
+          toast.classList.add('opacity-0', 'translate-y-2');
+        }, 2500);
+      }
+
+      function copyText(text, successMsg) {
+        const done = () => showToast(successMsg || 'Copied!');
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(done).catch(() => fallbackCopy(text, done));
+        } else fallbackCopy(text, done);
+      }
+
+      function fallbackCopy(text, cb) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(ta);
+        cb();
+      }
+
+      function citySlug(cityText) {
+        return (cityText || 'menifee').split(',')[0].trim().toLowerCase().replace(/[^a-z0-9]+/g, '') || 'menifee';
+      }
+
+      function buildFbSearchUrl(query, maxPrice, cityText) {
+        const slug = citySlug(cityText);
+        const params = new URLSearchParams();
+        if (query && query.trim()) params.set('query', query.trim());
+        if (maxPrice !== '' && Number(maxPrice) > 0) params.set('maxPrice', String(Number(maxPrice)));
+        params.set('exact', 'false');
+        return `https://www.facebook.com/marketplace/${slug}/search?${params.toString()}`;
+      }
+
+      function refreshIcons() {
+        if (window.lucide && typeof window.lucide.createIcons === 'function') window.lucide.createIcons();
+      }
+
+      function sourceBadgeHtml(source) {
+        const styles = {
+          'Facebook Marketplace': 'bg-fb-500 text-white',
+          'Amazon': 'bg-amber-500 text-slate-950',
+          'Walmart': 'bg-blue-700 text-white',
+          'Target': 'bg-red-600 text-white',
+          'Best Buy': 'bg-yellow-400 text-slate-950'
+        };
+        const label = source === 'Facebook Marketplace' ? 'FB Marketplace' : (source || 'Deal');
+        return `<span class="px-2.5 py-0.5 rounded-full text-[11px] font-extrabold shadow-sm ${styles[source] || 'bg-slate-800 text-white'}">${escapeHtml(label)}</span>`;
+      }
+
+      function normalizeDeal(d, idx) {
+        const src = String(d.source || 'Other Store');
+        const isFb = Boolean(d.isMarketplace) || src.toLowerCase().includes('facebook') || src.toLowerCase().includes('marketplace');
+        return {
+          id: d.id || ('feed-' + idx + '-' + String(d.title || '').slice(0, 12)),
+          source: isFb ? 'Facebook Marketplace' : src,
+          isMarketplace: isFb,
+          category: d.category || 'Deals',
+          title: String(d.title || 'Untitled Deal'),
+          description: d.description || '',
+          price: d.price != null && d.price !== '' ? Number(d.price) : null,
+          originalPrice: d.originalPrice != null && d.originalPrice !== '' ? Number(d.originalPrice) : null,
+          code: d.code || '',
+          condition: d.condition || (isFb ? 'Used' : ''),
+          seller: d.seller || (isFb ? 'FB Seller' : ''),
+          sellerRating: d.sellerRating || '',
+          city: d.city || (isFb ? state.locationCity : ''),
+          distanceMi: d.distanceMi != null ? Number(d.distanceMi) : null,
+          url: d.url || '',
+          image: d.image || d.imageUrl || placeholderThumb(isFb ? 'Facebook Marketplace' : src),
+          publishedAt: d.publishedAt || null,
+          votesWorks: Number(d.votesWorks || 0),
+          votesExpired: Number(d.votesExpired || 0)
+        };
+      }
+
+      async function fetchLiveFeed(url, showFeedback = false) {
+        const target = (url || state.feedUrl || DEFAULT_FEED_URL).trim();
+        const msgEl = document.getElementById('feedMsg');
+        try {
+          if (msgEl) msgEl.textContent = 'Loading ' + target + ' ...';
+          const cacheBust = target + (target.includes('?') ? '&' : '?') + '_t=' + Date.now();
+          const res = await fetch(cacheBust, { cache: 'no-store' });
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          const data = await res.json();
+          const arr = Array.isArray(data) ? data : (Array.isArray(data.deals) ? data.deals : []);
+          feedDeals = arr.map(normalizeDeal);
+          feedUpdatedAt = data.updatedAt || new Date().toISOString();
+          feedLoadedOk = true;
+          document.getElementById('feedBannerStatus').textContent = `Live Feed Connected • ${feedDeals.length} items`;
+          document.getElementById('feedStatusShort').textContent = `${feedDeals.length} Live`;
+          document.getElementById('statUpdated').textContent = timeAgo(feedUpdatedAt);
+          if (msgEl) msgEl.textContent = `Loaded ${feedDeals.length} real deals (updated ${timeAgo(feedUpdatedAt)}).`;
+          if (showFeedback) showToast(`Loaded ${feedDeals.length} live deals!`);
+        } catch (err) {
+          feedLoadedOk = false;
+          document.getElementById('feedBannerStatus').textContent = 'No deals.json connected yet';
+          document.getElementById('feedStatusShort').textContent = 'Connect Feed';
+          document.getElementById('statUpdated').textContent = 'Not linked';
+          if (msgEl) msgEl.textContent = 'Could not load feed from ' + target + ' — host with GitHub Pages or paste a valid URL.';
+          if (showFeedback) showToast('Feed not reachable yet', 'alert-circle');
+        }
+        renderAll();
+      }
+
+      function renderDealCard(deal, context = 'deals') {
+        const saved = state.savedIds.includes(deal.id);
+        const revealed = state.revealedIds.includes(deal.id);
+        const pct = pctOff(deal);
+        const saveAmt = dollarSaved(deal);
+        const note = state.notes[deal.id];
+        const fallback = placeholderThumb(deal.source);
+
+        return `
+          <article data-deal-card="${escapeHtml(deal.id)}" class="group bg-white rounded-3xl overflow-hidden shadow-card hover:shadow-cardHover transition-all duration-200 flex flex-col cursor-pointer border border-slate-100">
+            <div class="relative aspect-[4/3] overflow-hidden bg-white border-b border-slate-100">
+              <img src="${escapeHtml(deal.image)}" alt="${escapeHtml(deal.title)}" referrerpolicy="no-referrer" data-fallback="${escapeHtml(fallback)}" class="deal-img w-full h-full object-contain p-2 group-hover:scale-[1.03] transition-transform duration-300" loading="lazy" />
+              <div class="absolute top-3 left-3 flex flex-wrap items-center gap-1.5">
+                ${sourceBadgeHtml(deal.source)}
+                ${pct > 0 ? `<span class="px-2 py-0.5 rounded-full text-[11px] font-black bg-emerald-500 text-white shadow-sm">-${pct}%</span>` : ''}
+              </div>
+              <button data-save-btn="${escapeHtml(deal.id)}" type="button" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-white/95 hover:bg-white shadow flex items-center justify-center transition ${saved ? 'text-brand-500' : 'text-slate-500'}" aria-label="Toggle save">
+                <i data-lucide="bookmark" class="w-4 h-4 ${saved ? 'fill-current' : ''}"></i>
+              </button>
+              ${deal.isMarketplace && deal.city ? `
+                <div class="absolute bottom-2.5 left-3 px-2.5 py-0.5 rounded-full bg-slate-900/75 text-white text-[11px] font-semibold flex items-center gap-1">
+                  <i data-lucide="map-pin" class="w-3 h-3"></i> ${escapeHtml(deal.city)}${deal.distanceMi != null ? ' • ' + deal.distanceMi + ' mi' : ''}
+                </div>` : ''}
+            </div>
+
+            <div class="p-4 flex flex-col flex-1 gap-3">
+              <div class="flex-1 space-y-1">
+                <div class="flex items-center justify-between gap-2 text-[11px] font-semibold text-slate-400">
+                  <span>${escapeHtml(deal.category)}${deal.condition ? ' • ' + escapeHtml(deal.condition) : ''}</span>
+                  <span>${timeAgo(deal.publishedAt)}</span>
+                </div>
+                <h3 class="font-extrabold text-[15px] text-slate-900 leading-snug line-clamp-2">${escapeHtml(deal.title)}</h3>
+                ${note && context === 'saved' ? `<p class="text-xs bg-amber-50 text-amber-800 px-2.5 py-1.5 rounded-xl font-medium mt-1.5">Note: ${escapeHtml(note)}</p>` : ''}
+              </div>
+
+              <div class="flex items-end justify-between gap-2">
+                <div>
+                  <div class="flex items-baseline gap-1.5">
+                    <span class="text-xl font-black text-slate-900">${formatMoney(deal.price)}</span>
+                    ${deal.originalPrice && deal.price != null && deal.originalPrice > deal.price ? `<span class="text-xs font-semibold text-slate-400 line-through">${formatMoney(deal.originalPrice)}</span>` : ''}
+                  </div>
+                  ${saveAmt > 0 ? `<div class="text-[11px] font-bold text-emerald-600">Save ${formatMoney(saveAmt)}</div>` : ''}
+                </div>
+
+                ${deal.isMarketplace ? `
+                  <a data-ext-link="1" href="${escapeHtml(deal.url || buildFbSearchUrl(deal.title, '', deal.city || state.locationCity))}" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-fb-50 hover:bg-fb-500 text-fb-600 hover:text-white text-xs font-extrabold transition flex items-center gap-1.5 shrink-0">
+                    <i data-lucide="external-link" class="w-3.5 h-3.5"></i> View FB
+                  </a>
+                ` : deal.code ? `
+                  <button data-code-btn="${escapeHtml(deal.id)}" type="button" class="px-3 py-2 rounded-xl border-2 border-dashed ${revealed ? 'border-emerald-400 bg-emerald-50 text-emerald-700' : 'border-brand-400 bg-brand-50 text-brand-600 hover:bg-orange-100'} text-xs font-extrabold transition flex items-center gap-1.5 shrink-0">
+                    <i data-lucide="${revealed ? 'copy' : 'scissors'}" class="w-3.5 h-3.5"></i>
+                    <span>${revealed ? escapeHtml(deal.code) : 'Reveal Code'}</span>
+                  </button>
+                ` : `
+                  <a data-ext-link="1" href="${escapeHtml(deal.url || '#')}" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-brand-50 hover:bg-brand-500 text-brand-600 hover:text-white text-xs font-extrabold transition flex items-center gap-1.5 shrink-0">
+                    <span>Shop Deal</span>
+                  </a>
+                `}
+              </div>
+            </div>
+          </article>
+        `;
+      }
+
+      function attachImageFallbacks() {
+        document.querySelectorAll('img.deal-img').forEach(img => {
+          img.onerror = function () {
+            if (this.dataset.fallback && this.src !== this.dataset.fallback) {
+              this.src = this.dataset.fallback;
+            }
+          };
+        });
+      }
+
+      function renderFilterChips() {
+        document.getElementById('sourceFilterRow').innerHTML = SOURCES.map(src => {
+          const active = state.sourceFilter === src;
+          const isFb = src === 'Facebook Marketplace';
+          const cls = active ? (isFb ? 'bg-fb-500 text-white shadow-sm' : 'bg-brand-500 text-white shadow-sm') : (isFb ? 'bg-fb-50 text-fb-600 hover:bg-blue-100' : 'bg-slate-100 text-slate-700 hover:bg-slate-200');
+          return `<button data-source="${escapeHtml(src)}" type="button" class="px-3.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap transition flex items-center gap-1.5 ${cls}">${isFb ? '<i data-lucide="store" class="w-3.5 h-3.5"></i>' : ''}${escapeHtml(isFb ? 'FB Marketplace' : src)}</button>`;
+        }).join('');
+
+        document.getElementById('categoryFilterRow').innerHTML = CATEGORIES.map(cat => {
+          const active = state.categoryFilter === cat;
+          return `<button data-category="${escapeHtml(cat)}" type="button" class="px-3 py-1 rounded-full text-[11px] font-bold whitespace-nowrap transition ${active ? 'bg-slate-900 text-white' : 'bg-slate-100/80 text-slate-600 hover:bg-slate-200'}">${escapeHtml(cat)}</button>`;
+        }).join('');
+      }
+
+      function filteredDeals() {
+        const terms = state.searchQuery.trim().toLowerCase().split(/\s+/).filter(Boolean);
+        let list = allDeals().filter(d => {
+          if (state.sourceFilter !== 'All' && d.source !== state.sourceFilter) return false;
+          if (state.categoryFilter !== 'All' && d.category !== state.categoryFilter) return false;
+          if (terms.length > 0) {
+            const hay = [d.title, d.description, d.source, d.category, d.city, d.condition, d.code].join(' ').toLowerCase();
+            if (!terms.every(t => hay.includes(t))) return false;
+          }
+          return true;
+        });
+
+        switch (state.sortBy) {
+          case 'savings': list.sort((a, b) => dollarSaved(b) - dollarSaved(a)); break;
+          case 'percent': list.sort((a, b) => pctOff(b) - pctOff(a)); break;
+          case 'price_asc': list.sort((a, b) => (a.price ?? 999999) - (b.price ?? 999999)); break;
+          case 'closest': list.sort((a, b) => (a.distanceMi ?? 999) - (b.distanceMi ?? 999)); break;
+          default: list.sort((a, b) => (Date.parse(b.publishedAt || 0) || 0) - (Date.parse(a.publishedAt || 0) || 0)); break;
+        }
+        return list;
+      }
+
+      function renderDealsView() {
+        renderFilterChips();
+        const deals = filteredDeals();
+        const grid = document.getElementById('dealsGrid');
+        const empty = document.getElementById('dealsEmpty');
+        const total = allDeals().length;
+        const hasFilter = state.sourceFilter !== 'All' || state.categoryFilter !== 'All' || state.searchQuery.trim() !== '';
+
+        document.getElementById('resetFiltersBtn').classList.toggle('hidden', !hasFilter);
+        document.getElementById('clearSearchBtn').classList.toggle('hidden', state.searchQuery.trim() === '');
+
+        if (deals.length === 0) {
+          grid.innerHTML = '';
+          empty.classList.remove('hidden');
+          document.getElementById('emptyResetBtn').classList.toggle('hidden', total === 0);
+          document.getElementById('emptyHeading').textContent = total === 0 ? 'No live feed loaded yet' : 'No matching deals found';
+        } else {
+          empty.classList.add('hidden');
+          grid.innerHTML = deals.map(d => renderDealCard(d, 'deals')).join('');
+        }
+
+        document.getElementById('statTotalDeals').textContent = total;
+      }
+
+      function renderMarketplaceView() {}
+
+      function renderSavedView() {
+        const saved = allDeals().filter(d => state.savedIds.includes(d.id));
+        document.getElementById('savedTotalSavings').textContent = formatMoney(saved.reduce((s, d) => s + dollarSaved(d), 0));
+        document.getElementById('savedTotalCount').textContent = saved.length;
+        document.getElementById('savedEmpty').classList.toggle('hidden', saved.length > 0);
+        document.getElementById('savedGrid').innerHTML = saved.map(d => renderDealCard(d, 'saved')).join('');
+      }
+
+      function renderCommunityView() {
+        const list = allDeals().slice().sort((a, b) => (b.votesWorks - b.votesExpired) - (a.votesWorks - a.votesExpired));
+        const el = document.getElementById('communityList');
+        if (list.length === 0) {
+          el.innerHTML = `<div class="bg-white rounded-3xl p-8 text-center shadow-card text-sm text-slate-500">Once live deals load or you share one, community votes appear here.</div>`;
+          return;
+        }
+        el.innerHTML = list.map(d => {
+          const uv = state.userVotes[d.id];
+          return `
+            <div class="bg-white rounded-2xl p-4 shadow-card flex flex-col sm:flex-row sm:items-center gap-4 border border-slate-100">
+              <img src="${escapeHtml(d.image)}" alt="${escapeHtml(d.title)}" referrerpolicy="no-referrer" data-fallback="${escapeHtml(placeholderThumb(d.source))}" class="deal-img w-full sm:w-28 h-36 sm:h-20 object-contain rounded-xl bg-white border border-slate-100 shrink-0 cursor-pointer" data-open-modal="${escapeHtml(d.id)}" />
+              <div class="flex-1 min-w-0">
+                <div class="flex items-center flex-wrap gap-1.5 mb-1">
+                  ${sourceBadgeHtml(d.source)}
+                  <span class="text-xs font-extrabold text-emerald-600">${formatMoney(d.price)}</span>
+                  ${d.code ? `<span class="text-[11px] font-mono bg-orange-50 text-brand-600 px-2 py-0.5 rounded-md font-bold">${escapeHtml(d.code)}</span>` : ''}
+                </div>
+                <button data-open-modal="${escapeHtml(d.id)}" type="button" class="text-left font-bold text-sm text-slate-900 hover:text-brand-600 transition line-clamp-2">${escapeHtml(d.title)}</button>
+                <div class="text-xs text-slate-400 mt-0.5">${escapeHtml(d.category)} • ${timeAgo(d.publishedAt)}</div>
+              </div>
+              <div class="flex items-center gap-2 shrink-0">
+                <button data-vote-id="${escapeHtml(d.id)}" data-vote-type="works" type="button" class="px-3 py-1.5 rounded-xl text-xs font-bold flex items-center gap-1.5 transition ${uv === 'works' ? 'bg-emerald-500 text-white' : 'bg-emerald-50 text-emerald-700 hover:bg-emerald-100'}">
+                  <i data-lucide="thumbs-up" class="w-3.5 h-3.5"></i> Works (${d.votesWorks + (uv === 'works' ? 1 : 0)})
+                </button>
+                <button data-vote-id="${escapeHtml(d.id)}" data-vote-type="expired" type="button" class="px-3 py-1.5 rounded-xl text-xs font-bold flex items-center gap-1.5 transition ${uv === 'expired' ? 'bg-red-500 text-white' : 'bg-slate-100 text-slate-600 hover:bg-red-50 hover:text-red-600'}">
+                  <i data-lucide="thumbs-down" class="w-3.5 h-3.5"></i> Expired (${d.votesExpired + (uv === 'expired' ? 1 : 0)})
+                </button>
+              </div>
+            </div>`;
+        }).join('');
+      }
+
+      function updateNavAndBadges() {
+        if (state.activeTab === 'marketplace') state.activeTab = 'deals';
+        const sc = state.savedIds.length;
+        ['savedBadgeDesktop', 'savedBadgeMobile'].forEach(id => {
+          const el = document.getElementById(id);
+          el.textContent = sc;
+          el.classList.toggle('hidden', sc === 0);
+        });
+        document.querySelectorAll('.tab-view').forEach(v => v.classList.add('hidden'));
+        const activeView = document.getElementById('view-' + state.activeTab);
+        if (activeView) activeView.classList.remove('hidden');
+        document.querySelectorAll('.desktop-tab').forEach(btn => {
+          const on = btn.dataset.tab === state.activeTab;
+          btn.className = 'desktop-tab px-4 py-1.5 rounded-full text-sm font-semibold transition flex items-center gap-1.5 ' + (on ? 'bg-white text-brand-600 shadow-sm' : 'text-slate-600 hover:text-slate-900');
+        });
+        document.querySelectorAll('.mobile-tab').forEach(btn => {
+          const on = btn.dataset.tab === state.activeTab;
+          btn.className = 'mobile-tab relative flex flex-col items-center gap-0.5 py-1 text-[11px] font-semibold ' + (on ? 'text-brand-500' : 'text-slate-500');
+        });
+      }
+
+      function renderDarkMode() {
+        const root = document.documentElement;
+        root.classList.toggle('dark', Boolean(state.darkMode));
+        const icon = document.getElementById('darkModeIcon');
+        if (icon) icon.setAttribute('data-lucide', state.darkMode ? 'sun' : 'moon');
+        const metaTheme = document.querySelector('meta[name="theme-color"]');
+        if (metaTheme) metaTheme.setAttribute('content', state.darkMode ? '#0B1120' : '#7C3AED');
+      }
+
+      function renderFestiveTheme() {
+        const snow = document.getElementById('snowLayer');
+        const hat = document.getElementById('santaHatSvg');
+        const btn = document.getElementById('festiveToggleBtn');
+        if (state.festiveMode) {
+          hat.classList.remove('hidden');
+          btn.classList.add('text-brand-500', 'bg-orange-100');
+          if (!snow.dataset.built) {
+            snow.innerHTML = Array.from({ length: 14 }).map((_, i) => `<span class="snowflake" style="left:${Math.round((i * 7.5 + 3) % 98)}%;font-size:${i % 3 === 0 ? 14 : 9}px;animation-duration:${6 + (i % 5) * 1.4}s;animation-delay:${-(i * 0.9)}s;">${i % 3 === 0 ? '❄' : '•'}</span>`).join('');
+            snow.dataset.built = '1';
+          }
+          snow.classList.remove('hidden');
+        } else {
+          hat.classList.add('hidden');
+          snow.classList.add('hidden');
+          btn.classList.remove('text-brand-500', 'bg-orange-100');
+        }
+      }
+
+      function renderAll() {
+        updateNavAndBadges();
+        renderDarkMode();
+        renderFestiveTheme();
+        renderDealsView();
+        renderMarketplaceView();
+        renderSavedView();
+        renderCommunityView();
+        attachImageFallbacks();
+        refreshIcons();
+      }
+
+      function openDetailModal(id) {
+        const deal = allDeals().find(d => d.id === id);
+        if (!deal) return;
+        currentModalDealId = id;
+        const saved = state.savedIds.includes(id);
+        const pct = pctOff(deal);
+        const saveAmt = dollarSaved(deal);
+        const revealed = state.revealedIds.includes(id);
+
+        const img = document.getElementById('modalImg');
+        img.src = deal.image;
+        img.onerror = () => { img.src = placeholderThumb(deal.source); };
+        document.getElementById('modalBadgeRow').innerHTML = sourceBadgeHtml(deal.source);
+        document.getElementById('modalTitle').textContent = deal.title;
+        document.getElementById('modalDesc').textContent = deal.description || '';
+        document.getElementById('modalPrice').textContent = formatMoney(deal.price);
+        document.getElementById('modalOriginalPrice').textContent = deal.originalPrice && deal.price != null && deal.originalPrice > deal.price ? formatMoney(deal.originalPrice) : '';
+        document.getElementById('modalSavingsPill').textContent = pct > 0 ? `Save ${formatMoney(saveAmt)} (${pct}%)` : deal.source;
+        document.getElementById('modalMeta').textContent = deal.isMarketplace ? `${deal.condition || 'Used'} • ${deal.city || state.locationCity}` : `${deal.category} • ${deal.source}`;
+
+        const saveBtn = document.getElementById('modalSaveBtn');
+        saveBtn.className = `shrink-0 p-2 rounded-full transition ${saved ? 'bg-orange-50 text-brand-500' : 'bg-slate-100 text-slate-500 hover:bg-orange-50'}`;
+        saveBtn.innerHTML = `<i data-lucide="bookmark" class="w-5 h-5 ${saved ? 'fill-current' : ''}"></i>`;
+
+        const actionArea = document.getElementById('modalActionArea');
+        if (deal.isMarketplace) {
+          actionArea.innerHTML = `<a href="${escapeHtml(deal.url || buildFbSearchUrl(deal.title, '', deal.city || state.locationCity))}" target="_blank" rel="noopener noreferrer" class="w-full py-3 rounded-xl bg-fb-500 hover:bg-fb-600 text-white font-extrabold text-sm flex items-center justify-center gap-2 transition"><i data-lucide="external-link" class="w-4 h-4"></i> Open on Facebook Marketplace</a>`;
+        } else if (deal.code) {
+          actionArea.innerHTML = `<div class="rounded-2xl border-2 border-dashed border-brand-300 bg-brand-50 p-4 space-y-2.5 text-center">
+            <div class="text-[11px] font-bold uppercase tracking-wider text-brand-600">Promo Code</div>
+            <div class="font-mono text-2xl font-black text-slate-900 ${revealed ? '' : 'code-blur'}">${escapeHtml(deal.code)}</div>
+            <div class="flex gap-2">
+              <button id="modalRevealCopyBtn" type="button" class="flex-1 py-2.5 rounded-xl bg-brand-500 hover:bg-brand-600 text-white font-extrabold text-sm transition">${revealed ? 'Copy Code Again' : 'Reveal & Copy Code'}</button>
+              <a href="${escapeHtml(deal.url || '#')}" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm flex items-center gap-1.5">Shop <i data-lucide="external-link" class="w-3.5 h-3.5"></i></a>
+            </div>
+          </div>`;
+          document.getElementById('modalRevealCopyBtn').addEventListener('click', () => {
+            if (!state.revealedIds.includes(id)) state.revealedIds.push(id);
+            saveState();
+            copyText(deal.code, `Copied code ${deal.code}!`);
+            renderDealsView();
+            openDetailModal(id);
+          });
+        } else {
+          actionArea.innerHTML = `<a href="${escapeHtml(deal.url || '#')}" target="_blank" rel="noopener noreferrer" class="w-full py-3 rounded-xl bg-brand-500 hover:bg-brand-600 text-white font-extrabold text-sm flex items-center justify-center gap-2 transition">Open Store Listing <i data-lucide="external-link" class="w-4 h-4"></i></a>`;
+        }
+
+        document.getElementById('modalNoteInput').value = state.notes[id] || '';
+        document.getElementById('detailModal').classList.remove('hidden');
+        refreshIcons();
+      }
+
+
+      // Event Delegation
+      document.addEventListener('click', (e) => {
+        const tabBtn = e.target.closest('[data-tab]');
+        if (tabBtn) { state.activeTab = tabBtn.dataset.tab; saveState(); renderAll(); window.scrollTo({ top: 0, behavior: 'smooth' }); return; }
+        const srcBtn = e.target.closest('[data-source]');
+        if (srcBtn) { state.sourceFilter = srcBtn.dataset.source; saveState(); renderDealsView(); attachImageFallbacks(); refreshIcons(); return; }
+        const catBtn = e.target.closest('[data-category]');
+        if (catBtn) { state.categoryFilter = catBtn.dataset.category; saveState(); renderDealsView(); attachImageFallbacks(); refreshIcons(); return; }
+        const saveBtn = e.target.closest('[data-save-btn]');
+        if (saveBtn) {
+          e.stopPropagation();
+          const id = saveBtn.dataset.saveBtn;
+          const idx = state.savedIds.indexOf(id);
+          if (idx >= 0) { state.savedIds.splice(idx, 1); showToast('Removed from Saved', 'bookmark'); }
+          else { state.savedIds.push(id); showToast('Saved!', 'bookmark'); }
+          saveState(); renderAll(); return;
+        }
+        const codeBtn = e.target.closest('[data-code-btn]');
+        if (codeBtn) {
+          e.stopPropagation();
+          const deal = allDeals().find(d => d.id === codeBtn.dataset.codeBtn);
+          if (deal && deal.code) {
+            if (!state.revealedIds.includes(deal.id)) state.revealedIds.push(deal.id);
+            saveState(); copyText(deal.code, `Copied code ${deal.code}!`); renderAll();
+          }
+          return;
+        }
+        if (e.target.closest('[data-ext-link]')) { e.stopPropagation(); return; }
+        const voteBtn = e.target.closest('[data-vote-id]');
+        if (voteBtn) {
+          const id = voteBtn.dataset.voteId, type = voteBtn.dataset.voteType;
+          state.userVotes[id] = state.userVotes[id] === type ? null : type;
+          saveState(); renderCommunityView(); attachImageFallbacks(); refreshIcons(); return;
+        }
+        const om = e.target.closest('[data-open-modal]');
+        if (om) { openDetailModal(om.dataset.openModal); return; }
+        const card = e.target.closest('[data-deal-card]');
+        if (card) openDetailModal(card.dataset.dealCard);
+      });
+
+      // UI Bindings
+      document.getElementById('brandHomeBtn').addEventListener('click', () => { state.activeTab = 'deals'; saveState(); renderAll(); });
+      document.getElementById('darkModeToggleBtn').addEventListener('click', () => {
+        state.darkMode = !state.darkMode;
+        saveState();
+        renderDarkMode();
+        refreshIcons();
+        showToast(state.darkMode ? 'Dark theme enabled' : 'Light theme enabled', state.darkMode ? 'moon' : 'sun');
+      });
+      document.getElementById('festiveToggleBtn').addEventListener('click', () => { state.festiveMode = !state.festiveMode; saveState(); renderFestiveTheme(); });
+
+      // Feed Modal
+      function openFeedModal() {
+        document.getElementById('feedUrlInput').value = state.feedUrl || DEFAULT_FEED_URL;
+        document.getElementById('feedModal').classList.remove('hidden');
+      }
+      document.getElementById('feedSettingsBtn').addEventListener('click', openFeedModal);
+      document.getElementById('emptyFeedBtn').addEventListener('click', openFeedModal);
+      document.getElementById('closeFeedBtn').addEventListener('click', () => document.getElementById('feedModal').classList.add('hidden'));
+      document.getElementById('reloadFeedBtn').addEventListener('click', () => {
+        state.feedUrl = document.getElementById('feedUrlInput').value.trim() || DEFAULT_FEED_URL;
+        saveState();
+        fetchLiveFeed(state.feedUrl, true);
+      });
+      document.getElementById('resetFeedUrlBtn').addEventListener('click', () => {
+        document.getElementById('feedUrlInput').value = DEFAULT_FEED_URL;
+        state.feedUrl = DEFAULT_FEED_URL;
+        saveState();
+        fetchLiveFeed(DEFAULT_FEED_URL, true);
+      });
+
+      // Search & Sort
+      const searchInput = document.getElementById('searchInput');
+      searchInput.value = state.searchQuery;
+      searchInput.addEventListener('input', (e) => { state.searchQuery = e.target.value; saveState(); renderDealsView(); attachImageFallbacks(); refreshIcons(); });
+      document.getElementById('clearSearchBtn').addEventListener('click', () => { state.searchQuery = ''; searchInput.value = ''; saveState(); renderDealsView(); refreshIcons(); });
+      document.getElementById('sortSelect').value = state.sortBy;
+      document.getElementById('sortSelect').addEventListener('change', (e) => { state.sortBy = e.target.value; saveState(); renderDealsView(); attachImageFallbacks(); refreshIcons(); });
+      function resetFilters() { state.sourceFilter = 'All'; state.categoryFilter = 'All'; state.searchQuery = ''; searchInput.value = ''; saveState(); renderDealsView(); attachImageFallbacks(); refreshIcons(); }
+      document.getElementById('resetFiltersBtn').addEventListener('click', resetFilters);
+      document.getElementById('emptyResetBtn').addEventListener('click', resetFilters);
+
+
+      // Detail Modal
+      document.getElementById('closeDetailBtn').addEventListener('click', () => document.getElementById('detailModal').classList.add('hidden'));
+      document.getElementById('detailModal').addEventListener('click', e => { if (e.target.id === 'detailModal') e.currentTarget.classList.add('hidden'); });
+      document.getElementById('modalSaveBtn').addEventListener('click', () => {
+        if (!currentModalDealId) return;
+        const idx = state.savedIds.indexOf(currentModalDealId);
+        if (idx >= 0) state.savedIds.splice(idx, 1); else state.savedIds.push(currentModalDealId);
+        saveState(); renderAll(); openDetailModal(currentModalDealId);
+      });
+      document.getElementById('modalSaveNoteBtn').addEventListener('click', () => {
+        if (!currentModalDealId) return;
+        state.notes[currentModalDealId] = document.getElementById('modalNoteInput').value.trim();
+        if (!state.savedIds.includes(currentModalDealId) && state.notes[currentModalDealId]) state.savedIds.push(currentModalDealId);
+        saveState(); renderAll(); showToast('Note saved!');
+      });
+
+      // Add Modal
+      function openAddModal(mode = 'form') { document.getElementById('addModal').classList.remove('hidden'); switchAddMode(mode); }
+      function switchAddMode(mode) {
+        const isForm = mode === 'form';
+        document.getElementById('addDealForm').classList.toggle('hidden', !isForm);
+        document.getElementById('addJsonPanel').classList.toggle('hidden', isForm);
+        document.getElementById('addModeFormBtn').className = 'py-1.5 rounded-lg text-xs font-bold transition ' + (isForm ? 'bg-white shadow-sm text-slate-900' : 'text-slate-600');
+        document.getElementById('addModeJsonBtn').className = 'py-1.5 rounded-lg text-xs font-bold transition ' + (!isForm ? 'bg-white shadow-sm text-slate-900' : 'text-slate-600');
+      }
+      document.getElementById('openAddModalBtn').addEventListener('click', () => openAddModal('form'));
+      document.getElementById('emptyAddBtn').addEventListener('click', () => openAddModal('form'));
+      document.getElementById('communityPostBtn').addEventListener('click', () => openAddModal('form'));
+      document.getElementById('closeAddBtn').addEventListener('click', () => document.getElementById('addModal').classList.add('hidden'));
+      document.getElementById('addModeFormBtn').addEventListener('click', () => switchAddMode('form'));
+      document.getElementById('addModeJsonBtn').addEventListener('click', () => switchAddMode('json'));
+      document.getElementById('addSource').addEventListener('change', e => {
+        const isFb = e.target.value === 'Facebook Marketplace';
+        const fbFields = document.getElementById('addFbFields');
+        if (fbFields) fbFields.classList.toggle('hidden', !isFb);
+        document.getElementById('addPromoRow').classList.toggle('hidden', isFb);
+      });
+
+      document.getElementById('addDealForm').addEventListener('submit', e => {
+        e.preventDefault();
+        const src = document.getElementById('addSource').value;
+        const isFb = src === 'Facebook Marketplace';
+        const priceVal = Number(document.getElementById('addPrice').value);
+        const retailRaw = document.getElementById('addRetail').value;
+        const imgUrl = document.getElementById('addImage').value.trim();
+        const newDeal = normalizeDeal({
+          id: 'custom-' + Date.now(),
+          source: src,
+          isMarketplace: isFb,
+          category: document.getElementById('addCategory').value,
+          title: document.getElementById('addTitle').value.trim(),
+          description: document.getElementById('addDesc').value.trim(),
+          price: priceVal,
+          originalPrice: retailRaw ? Number(retailRaw) : null,
+          code: isFb ? '' : document.getElementById('addCode').value.trim().toUpperCase(),
+          condition: isFb ? document.getElementById('addCondition').value : '',
+          city: isFb ? state.locationCity : '',
+          distanceMi: isFb ? Number(document.getElementById('addDistance').value || 0) : null,
+          url: document.getElementById('addUrl').value.trim() || (isFb ? buildFbSearchUrl(document.getElementById('addTitle').value.trim(), '', state.locationCity) : ''),
+          image: imgUrl || placeholderThumb(src),
+          publishedAt: new Date().toISOString()
+        }, 0);
+        state.customDeals.unshift(newDeal);
+        state.savedIds.unshift(newDeal.id);
+        saveState(); e.target.reset();
+        document.getElementById('addModal').classList.add('hidden');
+        renderAll(); showToast('Deal added!');
+      });
+
+      document.getElementById('runJsonImportBtn').addEventListener('click', () => {
+        try {
+          const parsed = JSON.parse(document.getElementById('jsonImportArea').value.trim());
+          const arr = Array.isArray(parsed) ? parsed : (Array.isArray(parsed.deals) ? parsed.deals : []);
+          if (!arr.length) throw new Error('Expected a JSON array of deals.');
+          arr.forEach((item, i) => state.customDeals.unshift(normalizeDeal(item, i)));
+          saveState();
+          document.getElementById('addModal').classList.add('hidden');
+          document.getElementById('jsonImportArea').value = '';
+          renderAll(); showToast(`Imported ${arr.length} deals!`);
+        } catch (err) {
+          showToast('Invalid JSON: ' + err.message, 'alert-circle');
+        }
+      });
+
+
+      // Boot
+      renderAll();
+      fetchLiveFeed(state.feedUrl, false);
+    })();
+  </script>
+</body>
+</html>
